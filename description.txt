@@ -1,0 +1,34 @@
+Velo - AI powered future
+
+Velo is an AI model I plan to power almost everyday tasks, from an autonomous vehicle to a prosthetic arm.
+I intend to have it in modules: auto-drive (for vehicles), auto-farm (for farming), e-teacher (velo as a tutor), Ava (velo as an emotional support AI) and BCI (for the prosthetic arm)
+
+Flagship module:
+prosthetic arm - a multimodal BCI system for a bionic prosthetic arm 
+inputs: EEG signals - Alpha & Beta waves, Computer Vision
+
+EEG channels
+A 3-channel EEG Headset:
+	- C1: could be alpha
+	- C2: maybe even beta
+	- C3:  sth else
+
+The three will form the motor cortex.
+I don't intend to have a smooth movements. I only want a prototype that proves it possible.
+
+The design will implement the paradgym in neuroscience - Motor Imagery (MI)
+
+The EEG serves as the Intent recognition mechanism and velo executes the thought.
+
+The 3 channels could serve as co-ordinates or perhaps intent, eg: x, y, z or left, right, rest.
+
+Fusion of AI + Intent analysis proves to be efficient without needing full control over the arms co-ordinates.
+
+workflow
+
+[Brain Signals] --> [Signal Processing] --> [Intent Recognition] --> [Velo] --> [Motion planning] --> [Bionic arm Control]
+
+
+Object Context via Computer Vision
+
+[CV] --> [Object detection] --> [Distance Estimation] --> [Pose analysis] --> [Object data: cup|pst: 45cm, Orientation: 15 degrees]
