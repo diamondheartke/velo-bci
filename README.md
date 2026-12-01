@@ -3,9 +3,9 @@
 **Velo — AI-powered future**
 
 Velo is a modular AI Project that I'm developing to explore how the seamless power of Artificial Intelligence can interact with the physical world and assist people in performing everyday tasks.
-My long-term vision for this project is to build an AI system that can operate in various environments from autonomous vehicles and agriculture to education, emotional support and brain-computer interfaces.
+My long-term vision for this project is to build an AI system that can operate in different applications from autonomous vehicles and agriculture to education, emotional support and brain-computer interfaces.
 
-The BCI module is the flagship for this project.
+The BCI module is the flagship module for this project.
 
 I want to explore how a person could potentially communicate an intended movement or action through Motor Imagery (MI) and have an AI system interpret that intention, get to understand the person's surrounding environment and execute a corresponding action through a robotic prosthetic arm.
 
@@ -13,16 +13,16 @@ This project is my attempt to bring together *Artificial Intelligence, neuroscie
 
 ## Why I am building Velo
 
-From the start I've always been fascinated by Intelligence and the human mind, I've always wondered how one can move a limb and perform actions in a glorified sync. This project aims towards that curiosity - *Building an artificial limb capable as a human's*
+From the start I've always been fascinated by Intelligence and the human mind, I've always wondered how one can move a limb and perform actions in a glorified sync. This project grew from that curiosity - *Building an artificial limb capable as a human's*
 
-The working of the brain with the muscles is still a black box to me (with regards to mimic it to a working system)
+I still have much to learn about how the brain and muscles work together, particularly how to reproduce aspects of that process in an artificial system.
 Picture this: *A person intends to reach for a cup and the nervous system co-ordinates this movement* The person doesn't have to consciously calculate every joint angle when reaching for the cup, it just happens!
 
 I also want to implent a similar separation between intent and execution by exploring artificial systems and the working of the human brain in thought and execution.
 
 Instead of requiring a user to control every movement of the prosthetic arm  directly, I want Velo to recognize  a limited set of intentions and translate them into useful robotic actions.
 
-My goal isn't in any way to build a clinically capable prosthesis immediately. Instead I want to begin with a controlled prototype that demostrates the feasibility	of this approach.
+My goal isn't in any way to build a clinically capable prosthesis immediately. Instead I want to begin with a controlled prototype that demonstrates the feasibility of this approach.
 
 ## Project objective
 
@@ -42,15 +42,15 @@ I don't intent to achieve a smooth, unrestricted arm movement in the first proto
 ### 1. EEG signal acquisition
 
 For the EEG headset I plan to start with 3 channels to capture brain activity from the scalp.
-This arrangement will focus on the sensorimotor region, using suitable posistions from the  EEG 10-20 system:
+This arrangement will focus on the sensorimotor region, using suitable positions from the  EEG 10-20 system:
  - C3: This is the left sensorimotor region, it's commonly used for right hand motor imagery. 
  - Cz: The central midline region.
  - C4: This is the right sensorimotor region, it's commonly used for left-hand motor imagery.
  
-But for this prototype I'll only use the C3 region since I'll build the right arm. I'm keeping C4 for data purposes and to understand MI clearly.
+For the initial prototype, I will focus on right-hand motor imagery using the C3 region. I also intend to record activity from Cz and C4 to compare sensorimotor responses and investigate how additional channels affect classification.
 
 ```HTML
-<img src="https://chatgpt.com/g/g-p-6b0d8b9ecc8c8191b5b98b3a14bfe862-velo-a-multimodal-bci-system/c/6b0d8d20-6b94-83ea-93a0-4e0545d6fcbd" alt="channel-regions"></img>
+<img src="images/regions.jpg" alt="channel-regions"></img>
 ```
 
 For this project I'll investigate Motor Imagery (MI), particularly changes in sensorimotor rhthyms associated with imagined movement.
@@ -68,7 +68,7 @@ I'll investigate this signals as part of the signal processing pipeline. For now
 ### 2. Neural intent recognition
 
 The EEG signals will pass through a signal processing pipeline before Velo can process it.
-With that, I plan to investigate filtering with an AI model to filter out noise, feature extraction and classification techniques suitable for motor imagery EEG.
+With that, I plan to investigate EEG preprocessing techniques, including band-pass filtering, artifact rejection, feature extraction and classification methods suitable for motor imagery.
 
 For the 3-channel EEG I plan to have an intent class like: 
 > LEFT, RIGHT, REST
@@ -102,7 +102,7 @@ Velo:
 
 The overall outcome is that the EEg determines the intended action and Computer Vision determines the relevant object and its spatial properties.
 
-### 2. Computer vision
+### 3. Computer vision
 
 I intend to develop a Computer Vision module that allows Velo to understand the environment around the robotic arm.
 
@@ -125,9 +125,11 @@ The output would look something like:
 }
 ```
 
+**Note**: > *Distance and orientation estimates will depend on camera calibration and the method used for depth or pose estimation.*
+
 I'm developing this part of the project before receiving the physical hardware.
 
-### 3. Velo AI Core
+### 4. Velo AI Core
 
 The Velo Ai Core will combine inputs from the EEG classifier and the Computer Vision module.
 
@@ -145,18 +147,18 @@ The AI Core will not be responsible for directly controlling every motor instead
 
 With this separation I'll be able to test each subsystem independetly.
 
-### 4. Motion planning and control
+### 5. Motion planning and control
 
 The motion planning module will convert the selected action into a feasible movement for the robotic arm. The robotic controller will then execute the movement through the appropriate actuators.
 
-I intend as a starter to begin with a motorized gripper or limited rorbotic arm mechanism.
+I intend as a starter to begin with a motorized gripper or limited robotic arm mechanism.
 
 The initial control system will use a predefined movements and basic feedback rather than attempting unrestricted continuous control.
 
 ## System architecture
 
 ```HTML
-<img src="images/simple_workflow" alt="simple-workflow"></img>
+<img src="images/simple_workflow.png" alt="simple-workflow"></img>
 ```
 
 ## Hardware
@@ -180,7 +182,7 @@ I am currently seeking external funding to obtain the essential hardware require
 
 ## Software
 
-My language of choice for this project is python and suitable libraries for signal processing, Computer Vision and Machine learning.
+My language of choice for this project is Python and suitable libraries for signal processing, Computer Vision and Machine learning.
 
 The software stack for now is:
 - Python
@@ -190,8 +192,8 @@ The software stack for now is:
     - Firmata
 - A light weight Object detection model
 - EEG signal processing tools (but I can train a model for this task)
-- ESP32 firmware
-- Communication Interface between the AI Core and robotic controller
+- ESP32 firmware: motor commands, actuator control and safety limits.
+- Communication Protocol: serial or another suitable link between Python and the ESP32.
 
 I'll develop the software in stages so that the Computer Vision, intent recognition module and robotic control module can be tested independetly.
 
@@ -217,7 +219,7 @@ Include the total project cost. -->
 
 ## Limitations
 
-The current prototype is limited to the amount of spatial available for intent recognition due to the small number of channels.
+The current prototype is limited to the limited spatial information available for intent recognition due to the small number of channels.
 
 Also the classifier has limited set of intentions and the CV module is set to operate under controlled conditions.
 
@@ -234,15 +236,13 @@ After completing the first prototype, I intend to investigate:
 - More accurate object-pose estimation
 - Feedback-based robotic control
 - Expanded movement commands
-- A more capable mechanical prosthetic arm
+- a prosthetic arm with additional degrees of freedom
 
 The long-term objective is to develop Velo into a modular AI system capable of interpreting human intentions and translating them into useful actions across different environments.
 
 ## AI disclosure
 
-I used ChatGPT to research on Motor Imagery and actualize my project.
-Every writeup and journal entries are my own work and creativity.
+>I used ChatGPT to help me understand motor imagery, explore the system architecture and review technical ideas. I am responsible for the project design, implementation, testing and final documentation.
 
-> *The project design and workflow is my own intellectual working and this is my original work!*
 
 **Velo — AI-powered future**
