@@ -49,15 +49,13 @@ This arrangement will focus on the sensorimotor region, using suitable positions
  
 For the initial prototype, I will focus on right-hand motor imagery using the C3 region. I also intend to record activity from Cz and C4 to compare sensorimotor responses and investigate how additional channels affect classification.
 
-```HTML
-<img src="images/regions.jpg" alt="channel-regions"></img>
-```
+![channel-regions](images/regions.jpeg)
 
 For this project I'll investigate Motor Imagery (MI), particularly changes in sensorimotor rhthyms associated with imagined movement.
 
-**Motor Imagery**:" *In a Brain-Computer Interface (BCI), motor imagery is the mental simulation or imagination of body movement without physically moving muscles or needing external visual or auditory cues. Imagining a movement activates similar sensorimotor brain regions as real movement, creating distinct brain-wave shifts (such as changes in mu and beta rhythms via event-related desynchronization and synchronization) that a BCI decodes into device commands.* " [source] ((https://www.sciencedirect.com/topics/engineering/motor-imagery))
+**Motor Imagery**:"*In a Brain-Computer Interface (BCI), motor imagery is the mental simulation or imagination of body movement without physically moving muscles or needing external visual or auditory cues. Imagining a movement activates similar sensorimotor brain regions as real movement, creating distinct brain-wave shifts (such as changes in mu and beta rhythms via event-related desynchronization and synchronization) that a BCI decodes into device commands.*" [source](https://www.sciencedirect.com/topics/engineering/motor-imagery)
 
-**How it works**: *Signal capture: Sensors—most commonly non-invasive electroencephalography (EEG) electrodes placed over the sensorimotor cortex—record electrical brain activity.* [source] (https://ieeexplore.ieee.org/document/11059654/)
+**How it works**: *Signal capture: Sensors—most commonly non-invasive electroencephalography (EEG) electrodes placed over the sensorimotor cortex—record electrical brain activity.* [source](https://ieeexplore.ieee.org/document/11059654/)
 
 The relevant EEG activity include:
 - Mu rhythm, approximately 8–13 Hz.
@@ -157,9 +155,7 @@ The initial control system will use a predefined movements and basic feedback ra
 
 ## System architecture
 
-```HTML
-<img src="images/simple_workflow.png" alt="simple-workflow"></img>
-```
+![simple-workflow](images/simple_workflow.png)
 
 ## Hardware
 
