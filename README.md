@@ -49,7 +49,7 @@ This arrangement will focus on the sensorimotor region, using suitable positions
  
 For the initial prototype, I will focus on right-hand motor imagery using the C3 region. I also intend to record activity from Cz and C4 to compare sensorimotor responses and investigate how additional channels affect classification.
 
-![channel-regions](images/regions.jpeg)
+![channel-regions](images/regions.jpg)
 
 For this project I'll investigate Motor Imagery (MI), particularly changes in sensorimotor rhthyms associated with imagined movement.
 
