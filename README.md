@@ -201,32 +201,48 @@ Currently Velo is in its design and development-planning phase.
 
 So far I've managed to define the overall architecture and identified the major subsystems required for the prototype.
 
+Right now I'm focusing on developing the Computer Vision module as I prepare the hardware design and funding request.
+
+*I will update this section as the project progresses with implementation details, tests and photographs of the physical prototype*
+
 ## Design files
 
-<!-- Link to your CAD source, STEP assembly, PCB files,
-wiring diagram, and printable parts. -->
+<!-- Link to CAD source, STEP assembly, PCB files,
+wiring diagram and printable parts. -->
 
 ## Bill of Materials
 
-<!-- Add the approved BOM with product links and shipping.
+<!-- Approved BOM with product links and shipping.
 Include the total project cost. -->
 
 ## Limitations
 
-<!-- Explain the current limitations:
-number of EEG channels, classification accuracy,
-camera limitations, mechanical range, and safety. -->
+The current prototype is limited to the amount of spatial available for intent recognition due to the small number of channels.
+
+Also the classifier has limited set of intentions and the CV module is set to operate under controlled conditions.
+
+The robotic arm works only through predefined movements rather than unrestricted continuoues motion.
+
+But this limitations are intentional. First I want to establish a working foundation before increasing the complexity of the system.
 
 ## Future work
 
-<!-- Describe the next engineering steps:
-EEG integration, sensor fusion, feedback control,
-and further mechanical development. -->
+After completing the first prototype, I intend to investigate:
+- More reliable motor-imagery classification
+- Additional EEG channels
+- Improved sensor fusion
+- More accurate object-pose estimation
+- Feedback-based robotic control
+- Expanded movement commands
+- A more capable mechanical prosthetic arm
+
+The long-term objective is to develop Velo into a modular AI system capable of interpreting human intentions and translating them into useful actions across different environments.
 
 ## AI disclosure
 
 I used ChatGPT to research on Motor Imagery and actualize my project.
 Every writeup and journal entries are my own work and creativity.
 
-**The project design and workflow is my own intellectual working and this is my original work!**
+> *The project design and workflow is my own intellectual working and this is my original work!*
 
+**Velo — AI-powered future**
