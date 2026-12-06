@@ -13,5 +13,5 @@ I'll use OpenCV and a CNN model for this module
 
 ## Next Steps
 My plans are to:
-	- refine the Python-based computer vision pipeline.
-	- later research EEG preprocessing methods (such as band-pass filtering for mu and beta rhythms) and intent classification models.
+- refine the Python-based computer vision pipeline.
+- later research EEG preprocessing methods (such as band-pass filtering for mu and beta rhythms) and intent classification models.
