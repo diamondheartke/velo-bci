@@ -11,6 +11,8 @@ I want to explore how a person could potentially communicate an intended movemen
 
 This project is my attempt to bring together *Artificial Intelligence, neuroscience, Computer Vision* and *Robotics* into one unified working system.
 
+![velo-banner](velo-banner.jpg)
+
 ## Why I am building Velo
 
 From the start I've always been fascinated by Intelligence and the human mind, I've always wondered how one can move a limb and perform actions in a glorified sync. This project grew from that curiosity - *Building an artificial limb capable as a human's*
