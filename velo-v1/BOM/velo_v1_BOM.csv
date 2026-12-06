@@ -1,0 +1,27 @@
+Item ID,Subsystem,Component,Preliminary specification,Qty,Material / type,Manufacturing / sourcing,Unit cost (KES),Extended cost (KES),Supplier,Status,Notes
+M-001,Base,Base plate,180 x 160 x 8 mm,1,Aluminium 3 mm or 8 mm plywood/acrylic,Shop cut / donated material,,,TBD,To confirm,Select material based on available fabrication process
+M-002,Base,Base mounting feet,Non-slip rubber feet,4,Rubber,Purchase / donated,,,TBD,To confirm,
+M-003,Structure,Upright tower,112 mm high x 55 x 48 mm envelope,1,Aluminium plate/angle or printed PETG,Shop fabrication / 3D print,,,TBD,To confirm,Structural support; validate stiffness
+M-004,Structure,Upper arm link,180 mm pivot-centre length,1,Aluminium flat/bar or PETG with metal inserts,Shop fabrication / 3D print,,,TBD,To confirm,Final section dimensions depend on load analysis
+M-005,Structure,Forearm link,160 mm pivot-centre length,1,Aluminium flat/bar or PETG with metal inserts,Shop fabrication / 3D print,,,TBD,To confirm,
+M-006,Joints,Shoulder pivot shaft,8 mm diameter shaft with retainers,1,Steel,Purchase / cut,,,TBD,To confirm,Confirm bearing/bushing arrangement
+M-007,Joints,Elbow pivot shaft,8 mm diameter shaft with retainers,1,Steel,Purchase / cut,,,TBD,To confirm,
+M-008,Joints,Flanged bushings or bearings,For 8 mm pivot shafts,4,Metal/polymer,Purchase,,,TBD,To confirm,Two per joint; confirm exact bearing series
+M-009,Actuation,Shoulder actuator,High-torque metal-gear servo or geared DC actuator,1,Actuator,Purchase,,,TBD,Unselected,Torque calculation required before selection
+M-010,Actuation,Elbow actuator,High-torque metal-gear servo or geared DC actuator,1,Actuator,Purchase,,,TBD,Unselected,Torque calculation required before selection
+M-011,Actuation,Gripper actuator,Metal-gear servo with suitable output torque,1,Actuator,Purchase,,,TBD,Unselected,Select after jaw force and linkage design
+M-012,Gripper,Parallel jaw fingers,85 mm long x 14 x 18 mm concept envelope,2,PETG/nylon or aluminium,3D print / machine,,,TBD,To confirm,Replaceable finger tips
+M-013,Gripper,Gripping pads,18 x 18 mm approx. compliant pads,2,TPU/rubber,3D print / purchase,,,TBD,To confirm,Adapt surface to cup and box
+M-014,Gripper,Jaw guide rods,6 mm diameter x 90 mm approx.,2,Steel,Purchase / cut,,,TBD,To confirm,Final guide layout not yet resolved
+M-015,Gripper,Linear bushings,For 6 mm guide rods,4,Polymer/metal,Purchase,,,TBD,To confirm,
+M-016,Gripper,Jaw linkage,Slider/crank or rack linkage set,1 set,Aluminium/PETG/steel,Machine / print,,,TBD,To confirm,Conceptual in current assembly; detailed mechanism pending
+E-001,Electronics,ESP32 development board,ESP32 DevKit compatible,1,Electronics,Purchase / donated,,,TBD,To confirm,Controller for actuator commands and serial communications
+E-002,Electronics,Servo power supply,Regulated supply sized for simultaneous actuator stall current,1,DC supply,Purchase,,,TBD,Unselected,Do not power servos from ESP32 5 V pin
+E-003,Electronics,Motor/servo driver,Multi-channel PWM servo driver if required,1,Driver board,Purchase,,,TBD,To confirm,Depends on actuator interface and count
+E-004,Electronics,Emergency stop,Normally-closed latching switch / power cut-off,1,Electrical safety,Purchase,,,TBD,To confirm,Should interrupt actuator power independently of software
+E-005,Electronics,Wiring and connectors,Stranded wire, connectors, strain relief,1 lot,Electrical,Purchase / donated,,,TBD,To confirm,Wire gauge based on current
+S-001,Sensing,Limit switches,Shoulder and elbow travel limits,4,Electromechanical,Purchase,,,TBD,To confirm,Two per actuated joint where practical
+S-002,Sensing,Camera,USB camera or suitable module,1,Camera,Purchase / existing,,,TBD,To confirm,Exact model depends on CV and mounting
+B-001,Fasteners,M3/M4 fastener assortment,Socket-head screws, nuts, washers,1 lot,Steel,Purchase / donated,,,TBD,To confirm,Finalize lengths from CAD drawings
+B-002,Fasteners,Threaded inserts,Heat-set inserts matched to printed parts,1 lot,Brass,Purchase,,,TBD,To confirm,
+B-003,Fasteners,Cable management,Clips / spiral wrap / ties,1 lot,Polymer,Purchase / donated,,,TBD,To confirm,
