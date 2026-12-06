@@ -1,1 +1,6 @@
 *.geany
+
+# virtual environment
+velo/Include
+velo/Lib
+velo/Scripts
