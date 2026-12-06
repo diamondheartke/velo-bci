@@ -9,6 +9,7 @@ I've alreay mapped out the hardware requirements and software specification
 
 ## Current Focus
 Right now I'm focusing on building out the computer vision module while I get everything ready for the hardware and EEG setup.
+I'll use OpenCV and a CNN model for this module
 
 ## Next Steps
 My plans are to:
