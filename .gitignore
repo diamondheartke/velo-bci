@@ -1,6 +1,27 @@
+# Geany
 *.geany
 
-# virtual environment
-velo/Include
-velo/Lib
-velo/Scripts
+# Python virtual environment
+velo/Include/
+velo/Lib/
+velo/Scripts/
+velo/Library/
+velo/share/
+velo/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
+
+# IDE
+.vscode/
+.idea/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
