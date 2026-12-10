@@ -1,0 +1,861 @@
+PS C:\WINDOWS\system32> $log = "$env:USERPROFILE\.wakatime\wakatime.log"
+PS C:\WINDOWS\system32> Get-Content $log -Tail 300 | Select-String -Pattern "download|install|upgrade|update|CLI version
+|wakatime-cli"
+
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/filter.go:22","func":"1","level":"debug","message":"
+execute project filtering","now":"2026-12-10T14:06:56Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/heartbeat/sanitize.go:33","func":"1","level":"debug","messag
+e":"execute heartbeat sanitization","now":"2026-12-10T14:06:56Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/offline/offline.go:52","func":"1","level":"debug","message":
+"execute offline queue with file C:\\Users\\User\\.wakatime.bdb","now":"2026-12-10T14:06:56Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/backoff/backoff.go:40","func":"1","level":"debug","message":
+"execute heartbeat backoff algorithm","now":"2026-12-10T14:06:56Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/backoff/backoff.go:78","func":"shouldBackoff","level":"debug
+","message":"exponential backoff tried 10 times since Dec 10 13:44:51, will retry at Dec 10
+18:00:51","now":"2026-12-10T14:06:56Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/offline/offline.go:62","func":"1","level":"debug","message":
+"pushing 1 heartbeat(s) to queue due to error","now":"2026-12-10T14:06:56Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/run.go:246","func":"runCmd","level":"error","message":"faile
+d to run command: sending heartbeat(s) later due to api error: won't send heartbeat due to
+backoff","now":"2026-12-10T14:06:56Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/api/diagnostic.go:28","func":"SendDiagnostics","level":"debu
+g","message":"sending diagnostic data to api at
+https://hackatime.hackclub.com/api/hackatime/v1/plugins/errors","now":"2026-12-10T14:06:56Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/run.go:252","func":"runCmd","level":"warning","message":"fai
+led to send diagnostics: failed to send diagnostics to the API: invalid response status from
+\"https://hackatime.hackclub.com/api/hackatime/v1/plugins/errors\". got: 404, want: 201. body:
+\"{\\\"error\\\":\\\"Page Not Found\\\",\\\"message\\\":\\\"The page you were looking for doesn't exist. You may have
+mistyped the address or the page may have
+moved.\\\",\\\"status\\\":404}\"","now":"2026-12-10T14:06:57Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/run.go:108","func":"Run","level":"debug","message":"command:
+ heartbeat","now":"2026-12-10T14:10:21Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/heartbeat/heartbeat.go:86","func":"SendHeartbeats","level":"
+debug","message":"params: api params: (api key: '<hidden>c35e', api url:
+'https://hackatime.hackclub.com/api/hackatime/v1', backoff at: '2026-12-10T13:44:51Z', backoff retries: 10, hostname:
+'Lenovo', plugin: 'vscode/1.79.2 vscode-wakatime/25.0.7', timeout: 2m0s, disable ssl verify: false, proxy url: '', ssl
+cert filepath: ''), heartbeat params: (category: 'coding', cursor position: '24', entity:
+'c:\\Users\\User\\Desktop\\project\\velo-bci\\annoying.py', entity type: 'file', num extra heartbeats: 0, is write:
+false, language: '', line number: '41', lines in file: '50', time: 1796911821.61943, filter params: (exclude: '[]',
+exclude unknown project: false, include: '[]', include only with project file: false), project params: (alternate:
+'velo-bci', disable submodule: '[]', map patterns: '[]', override: ''), sanitize params: (hide branch names: '[]',
+hide project folder: false, hide file names: '[]', hide project names: '[]', project path override:
+'c:\\Users\\User\\Desktop\\project\\velo-bci')), offline params: (disabled: false, queue file: '', num sync max:
+1000), status bar params: (hide categories: false)","now":"2026-12-10T14:10:21Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/heartbeat/format.go:25","func":"1","level":"debug","message"
+:"execute heartbeat filepath formatting","now":"2026-12-10T14:10:22Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/filter/filter.go:28","func":"1","level":"debug","message":"e
+xecute heartbeat filtering","now":"2026-12-10T14:10:22Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/heartbeat/entity_modify.go:15","func":"1","level":"debug","m
+essage":"execute heartbeat entity modifier","now":"2026-12-10T14:10:22Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/remote/remote.go:47","func":"1","level":"debug","message":"e
+xecute remote file detection","now":"2026-12-10T14:10:22Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/filestats/filestats.go:29","func":"1","level":"debug","messa
+ge":"execute filestats detection","now":"2026-12-10T14:10:22Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/language/language.go:19","func":"1","level":"debug","message
+":"execute language detection","now":"2026-12-10T14:10:22Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/deps/deps.go:38","func":"1","level":"debug","message":"execu
+te dependency detection","now":"2026-12-10T14:10:22Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/project.go:69","func":"1","level":"debug","message":
+"execute project detection","now":"2026-12-10T14:10:22Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/file.go:22","func":"Detect","level":"debug","message
+":"execute file project detection","now":"2026-12-10T14:10:22Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/map.go:29","func":"Detect","level":"debug","message"
+:"execute map project detection","now":"2026-12-10T14:10:22Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/git.go:23","func":"Detect","level":"debug","message"
+:"execute git project detection","now":"2026-12-10T14:10:22Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/filter.go:22","func":"1","level":"debug","message":"
+execute project filtering","now":"2026-12-10T14:10:22Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/heartbeat/sanitize.go:33","func":"1","level":"debug","messag
+e":"execute heartbeat sanitization","now":"2026-12-10T14:10:22Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/offline/offline.go:52","func":"1","level":"debug","message":
+"execute offline queue with file C:\\Users\\User\\.wakatime.bdb","now":"2026-12-10T14:10:22Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/backoff/backoff.go:40","func":"1","level":"debug","message":
+"execute heartbeat backoff algorithm","now":"2026-12-10T14:10:22Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/backoff/backoff.go:78","func":"shouldBackoff","level":"debug
+","message":"exponential backoff tried 10 times since Dec 10 13:44:51, will retry at Dec 10
+18:00:51","now":"2026-12-10T14:10:22Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/offline/offline.go:62","func":"1","level":"debug","message":
+"pushing 1 heartbeat(s) to queue due to error","now":"2026-12-10T14:10:22Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/run.go:246","func":"runCmd","level":"error","message":"faile
+d to run command: sending heartbeat(s) later due to api error: won't send heartbeat due to
+backoff","now":"2026-12-10T14:10:22Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/api/diagnostic.go:28","func":"SendDiagnostics","level":"debu
+g","message":"sending diagnostic data to api at
+https://hackatime.hackclub.com/api/hackatime/v1/plugins/errors","now":"2026-12-10T14:10:22Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/run.go:252","func":"runCmd","level":"warning","message":"fai
+led to send diagnostics: failed to send diagnostics to the API: invalid response status from
+\"https://hackatime.hackclub.com/api/hackatime/v1/plugins/errors\". got: 404, want: 201. body:
+\"{\\\"error\\\":\\\"Page Not Found\\\",\\\"message\\\":\\\"The page you were looking for doesn't exist. You may have
+mistyped the address or the page may have
+moved.\\\",\\\"status\\\":404}\"","now":"2026-12-10T14:10:23Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/run.go:108","func":"Run","level":"debug","message":"command:
+ heartbeat","now":"2026-12-10T14:10:29Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/heartbeat/heartbeat.go:86","func":"SendHeartbeats","level":"
+debug","message":"params: api params: (api key: '<hidden>c35e', api url:
+'https://hackatime.hackclub.com/api/hackatime/v1', backoff at: '2026-12-10T13:44:51Z', backoff retries: 10, hostname:
+'Lenovo', plugin: 'vscode/1.79.2 vscode-wakatime/25.0.7', timeout: 2m0s, disable ssl verify: false, proxy url: '', ssl
+cert filepath: ''), heartbeat params: (category: 'coding', cursor position: '1', entity:
+'c:\\Users\\User\\Desktop\\project\\velo-bci\\test.py', entity type: 'file', num extra heartbeats: 0, is write: false,
+language: '', line number: '1', lines in file: '1', time: 1796911829.05474, filter params: (exclude: '[]', exclude
+unknown project: false, include: '[]', include only with project file: false), project params: (alternate: 'velo-bci',
+disable submodule: '[]', map patterns: '[]', override: ''), sanitize params: (hide branch names: '[]', hide project
+folder: false, hide file names: '[]', hide project names: '[]', project path override:
+'c:\\Users\\User\\Desktop\\project\\velo-bci')), offline params: (disabled: false, queue file: '', num sync max:
+1000), status bar params: (hide categories: false)","now":"2026-12-10T14:10:29Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/heartbeat/format.go:25","func":"1","level":"debug","message"
+:"execute heartbeat filepath formatting","now":"2026-12-10T14:10:29Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/filter/filter.go:28","func":"1","level":"debug","message":"e
+xecute heartbeat filtering","now":"2026-12-10T14:10:29Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/heartbeat/entity_modify.go:15","func":"1","level":"debug","m
+essage":"execute heartbeat entity modifier","now":"2026-12-10T14:10:29Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/remote/remote.go:47","func":"1","level":"debug","message":"e
+xecute remote file detection","now":"2026-12-10T14:10:29Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/filestats/filestats.go:29","func":"1","level":"debug","messa
+ge":"execute filestats detection","now":"2026-12-10T14:10:29Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/language/language.go:19","func":"1","level":"debug","message
+":"execute language detection","now":"2026-12-10T14:10:29Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/deps/deps.go:38","func":"1","level":"debug","message":"execu
+te dependency detection","now":"2026-12-10T14:10:29Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/project.go:69","func":"1","level":"debug","message":
+"execute project detection","now":"2026-12-10T14:10:29Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/file.go:22","func":"Detect","level":"debug","message
+":"execute file project detection","now":"2026-12-10T14:10:29Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/map.go:29","func":"Detect","level":"debug","message"
+:"execute map project detection","now":"2026-12-10T14:10:29Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/git.go:23","func":"Detect","level":"debug","message"
+:"execute git project detection","now":"2026-12-10T14:10:29Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/filter.go:22","func":"1","level":"debug","message":"
+execute project filtering","now":"2026-12-10T14:10:29Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/heartbeat/sanitize.go:33","func":"1","level":"debug","messag
+e":"execute heartbeat sanitization","now":"2026-12-10T14:10:29Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/offline/offline.go:52","func":"1","level":"debug","message":
+"execute offline queue with file C:\\Users\\User\\.wakatime.bdb","now":"2026-12-10T14:10:29Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/backoff/backoff.go:40","func":"1","level":"debug","message":
+"execute heartbeat backoff algorithm","now":"2026-12-10T14:10:29Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/backoff/backoff.go:78","func":"shouldBackoff","level":"debug
+","message":"exponential backoff tried 10 times since Dec 10 13:44:51, will retry at Dec 10
+18:00:51","now":"2026-12-10T14:10:29Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/offline/offline.go:62","func":"1","level":"debug","message":
+"pushing 1 heartbeat(s) to queue due to error","now":"2026-12-10T14:10:29Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/run.go:246","func":"runCmd","level":"error","message":"faile
+d to run command: sending heartbeat(s) later due to api error: won't send heartbeat due to
+backoff","now":"2026-12-10T14:10:29Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/api/diagnostic.go:28","func":"SendDiagnostics","level":"debu
+g","message":"sending diagnostic data to api at
+https://hackatime.hackclub.com/api/hackatime/v1/plugins/errors","now":"2026-12-10T14:10:29Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/run.go:252","func":"runCmd","level":"warning","message":"fai
+led to send diagnostics: failed to send diagnostics to the API: invalid response status from
+\"https://hackatime.hackclub.com/api/hackatime/v1/plugins/errors\". got: 404, want: 201. body:
+\"{\\\"error\\\":\\\"Page Not Found\\\",\\\"message\\\":\\\"The page you were looking for doesn't exist. You may have
+mistyped the address or the page may have
+moved.\\\",\\\"status\\\":404}\"","now":"2026-12-10T14:10:29Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/run.go:108","func":"Run","level":"debug","message":"command:
+ heartbeat","now":"2026-12-10T14:10:36Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/heartbeat/heartbeat.go:86","func":"SendHeartbeats","level":"
+debug","message":"params: api params: (api key: '<hidden>c35e', api url:
+'https://hackatime.hackclub.com/api/hackatime/v1', backoff at: '2026-12-10T13:44:51Z', backoff retries: 10, hostname:
+'Lenovo', plugin: 'vscode/1.79.2 vscode-wakatime/25.0.7', timeout: 2m0s, disable ssl verify: false, proxy url: '', ssl
+cert filepath: ''), heartbeat params: (category: 'coding', cursor position: '24', entity:
+'c:\\Users\\User\\Desktop\\project\\velo-bci\\annoying.py', entity type: 'file', num extra heartbeats: 0, is write:
+false, language: '', line number: '41', lines in file: '50', time: 1796911836.81542, filter params: (exclude: '[]',
+exclude unknown project: false, include: '[]', include only with project file: false), project params: (alternate:
+'velo-bci', disable submodule: '[]', map patterns: '[]', override: ''), sanitize params: (hide branch names: '[]',
+hide project folder: false, hide file names: '[]', hide project names: '[]', project path override:
+'c:\\Users\\User\\Desktop\\project\\velo-bci')), offline params: (disabled: false, queue file: '', num sync max:
+1000), status bar params: (hide categories: false)","now":"2026-12-10T14:10:36Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/heartbeat/format.go:25","func":"1","level":"debug","message"
+:"execute heartbeat filepath formatting","now":"2026-12-10T14:10:36Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/filter/filter.go:28","func":"1","level":"debug","message":"e
+xecute heartbeat filtering","now":"2026-12-10T14:10:36Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/heartbeat/entity_modify.go:15","func":"1","level":"debug","m
+essage":"execute heartbeat entity modifier","now":"2026-12-10T14:10:36Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/remote/remote.go:47","func":"1","level":"debug","message":"e
+xecute remote file detection","now":"2026-12-10T14:10:36Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/filestats/filestats.go:29","func":"1","level":"debug","messa
+ge":"execute filestats detection","now":"2026-12-10T14:10:36Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/language/language.go:19","func":"1","level":"debug","message
+":"execute language detection","now":"2026-12-10T14:10:36Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/deps/deps.go:38","func":"1","level":"debug","message":"execu
+te dependency detection","now":"2026-12-10T14:10:36Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/project.go:69","func":"1","level":"debug","message":
+"execute project detection","now":"2026-12-10T14:10:36Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/file.go:22","func":"Detect","level":"debug","message
+":"execute file project detection","now":"2026-12-10T14:10:36Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/map.go:29","func":"Detect","level":"debug","message"
+:"execute map project detection","now":"2026-12-10T14:10:36Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/git.go:23","func":"Detect","level":"debug","message"
+:"execute git project detection","now":"2026-12-10T14:10:36Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/filter.go:22","func":"1","level":"debug","message":"
+execute project filtering","now":"2026-12-10T14:10:37Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/heartbeat/sanitize.go:33","func":"1","level":"debug","messag
+e":"execute heartbeat sanitization","now":"2026-12-10T14:10:37Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/offline/offline.go:52","func":"1","level":"debug","message":
+"execute offline queue with file C:\\Users\\User\\.wakatime.bdb","now":"2026-12-10T14:10:37Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/backoff/backoff.go:40","func":"1","level":"debug","message":
+"execute heartbeat backoff algorithm","now":"2026-12-10T14:10:37Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/backoff/backoff.go:78","func":"shouldBackoff","level":"debug
+","message":"exponential backoff tried 10 times since Dec 10 13:44:51, will retry at Dec 10
+18:00:51","now":"2026-12-10T14:10:37Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/offline/offline.go:62","func":"1","level":"debug","message":
+"pushing 1 heartbeat(s) to queue due to error","now":"2026-12-10T14:10:37Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/run.go:246","func":"runCmd","level":"error","message":"faile
+d to run command: sending heartbeat(s) later due to api error: won't send heartbeat due to
+backoff","now":"2026-12-10T14:10:37Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/api/diagnostic.go:28","func":"SendDiagnostics","level":"debu
+g","message":"sending diagnostic data to api at
+https://hackatime.hackclub.com/api/hackatime/v1/plugins/errors","now":"2026-12-10T14:10:37Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/run.go:252","func":"runCmd","level":"warning","message":"fai
+led to send diagnostics: failed to send diagnostics to the API: invalid response status from
+\"https://hackatime.hackclub.com/api/hackatime/v1/plugins/errors\". got: 404, want: 201. body:
+\"{\\\"error\\\":\\\"Page Not Found\\\",\\\"message\\\":\\\"The page you were looking for doesn't exist. You may have
+mistyped the address or the page may have
+moved.\\\",\\\"status\\\":404}\"","now":"2026-12-10T14:10:37Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/run.go:108","func":"Run","level":"debug","message":"command:
+ heartbeat","now":"2026-12-10T14:10:45Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/heartbeat/heartbeat.go:86","func":"SendHeartbeats","level":"
+debug","message":"params: api params: (api key: '<hidden>c35e', api url:
+'https://hackatime.hackclub.com/api/hackatime/v1', backoff at: '2026-12-10T13:44:51Z', backoff retries: 10, hostname:
+'Lenovo', plugin: 'vscode/1.79.2 vscode-wakatime/25.0.7', timeout: 2m0s, disable ssl verify: false, proxy url: '', ssl
+cert filepath: ''), heartbeat params: (category: 'coding', cursor position: '1', entity:
+'c:\\Users\\User\\Desktop\\project\\velo-bci\\annoying.py', entity type: 'file', num extra heartbeats: 0, is write:
+true, language: '', line number: '1', lines in file: '1', time: 1796911845.01402, filter params: (exclude: '[]',
+exclude unknown project: false, include: '[]', include only with project file: false), project params: (alternate:
+'velo-bci', disable submodule: '[]', map patterns: '[]', override: ''), sanitize params: (hide branch names: '[]',
+hide project folder: false, hide file names: '[]', hide project names: '[]', project path override:
+'c:\\Users\\User\\Desktop\\project\\velo-bci')), offline params: (disabled: false, queue file: '', num sync max:
+1000), status bar params: (hide categories: false)","now":"2026-12-10T14:10:45Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/heartbeat/format.go:25","func":"1","level":"debug","message"
+:"execute heartbeat filepath formatting","now":"2026-12-10T14:10:45Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/filter/filter.go:28","func":"1","level":"debug","message":"e
+xecute heartbeat filtering","now":"2026-12-10T14:10:45Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/heartbeat/entity_modify.go:15","func":"1","level":"debug","m
+essage":"execute heartbeat entity modifier","now":"2026-12-10T14:10:45Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/remote/remote.go:47","func":"1","level":"debug","message":"e
+xecute remote file detection","now":"2026-12-10T14:10:45Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/filestats/filestats.go:29","func":"1","level":"debug","messa
+ge":"execute filestats detection","now":"2026-12-10T14:10:45Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/language/language.go:19","func":"1","level":"debug","message
+":"execute language detection","now":"2026-12-10T14:10:45Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/deps/deps.go:38","func":"1","level":"debug","message":"execu
+te dependency detection","now":"2026-12-10T14:10:45Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/project.go:69","func":"1","level":"debug","message":
+"execute project detection","now":"2026-12-10T14:10:45Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/file.go:22","func":"Detect","level":"debug","message
+":"execute file project detection","now":"2026-12-10T14:10:45Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/map.go:29","func":"Detect","level":"debug","message"
+:"execute map project detection","now":"2026-12-10T14:10:45Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/git.go:23","func":"Detect","level":"debug","message"
+:"execute git project detection","now":"2026-12-10T14:10:45Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/filter.go:22","func":"1","level":"debug","message":"
+execute project filtering","now":"2026-12-10T14:10:45Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/heartbeat/sanitize.go:33","func":"1","level":"debug","messag
+e":"execute heartbeat sanitization","now":"2026-12-10T14:10:45Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/offline/offline.go:52","func":"1","level":"debug","message":
+"execute offline queue with file C:\\Users\\User\\.wakatime.bdb","now":"2026-12-10T14:10:45Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/backoff/backoff.go:40","func":"1","level":"debug","message":
+"execute heartbeat backoff algorithm","now":"2026-12-10T14:10:45Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/backoff/backoff.go:78","func":"shouldBackoff","level":"debug
+","message":"exponential backoff tried 10 times since Dec 10 13:44:51, will retry at Dec 10
+18:00:51","now":"2026-12-10T14:10:45Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/offline/offline.go:62","func":"1","level":"debug","message":
+"pushing 1 heartbeat(s) to queue due to error","now":"2026-12-10T14:10:45Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/run.go:246","func":"runCmd","level":"error","message":"faile
+d to run command: sending heartbeat(s) later due to api error: won't send heartbeat due to
+backoff","now":"2026-12-10T14:10:45Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/api/diagnostic.go:28","func":"SendDiagnostics","level":"debu
+g","message":"sending diagnostic data to api at
+https://hackatime.hackclub.com/api/hackatime/v1/plugins/errors","now":"2026-12-10T14:10:45Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/run.go:252","func":"runCmd","level":"warning","message":"fai
+led to send diagnostics: failed to send diagnostics to the API: invalid response status from
+\"https://hackatime.hackclub.com/api/hackatime/v1/plugins/errors\". got: 404, want: 201. body:
+\"{\\\"error\\\":\\\"Page Not Found\\\",\\\"message\\\":\\\"The page you were looking for doesn't exist. You may have
+mistyped the address or the page may have
+moved.\\\",\\\"status\\\":404}\"","now":"2026-12-10T14:10:45Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/run.go:108","func":"Run","level":"debug","message":"command:
+ heartbeat","now":"2026-12-10T14:10:52Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/heartbeat/heartbeat.go:86","func":"SendHeartbeats","level":"
+debug","message":"params: api params: (api key: '<hidden>c35e', api url:
+'https://hackatime.hackclub.com/api/hackatime/v1', backoff at: '2026-12-10T13:44:51Z', backoff retries: 10, hostname:
+'Lenovo', plugin: 'vscode/1.79.2 vscode-wakatime/25.0.7', timeout: 2m0s, disable ssl verify: false, proxy url: '', ssl
+cert filepath: ''), heartbeat params: (category: 'coding', cursor position: '1', entity:
+'c:\\Users\\User\\Desktop\\project\\velo-bci\\annoying.py', entity type: 'file', num extra heartbeats: 0, is write:
+false, language: '', line number: '1', lines in file: '1', time: 1796911852.61964, filter params: (exclude: '[]',
+exclude unknown project: false, include: '[]', include only with project file: false), project params: (alternate:
+'velo-bci', disable submodule: '[]', map patterns: '[]', override: ''), sanitize params: (hide branch names: '[]',
+hide project folder: false, hide file names: '[]', hide project names: '[]', project path override:
+'c:\\Users\\User\\Desktop\\project\\velo-bci')), offline params: (disabled: false, queue file: '', num sync max:
+1000), status bar params: (hide categories: false)","now":"2026-12-10T14:10:52Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/heartbeat/format.go:25","func":"1","level":"debug","message"
+:"execute heartbeat filepath formatting","now":"2026-12-10T14:10:52Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/filter/filter.go:28","func":"1","level":"debug","message":"e
+xecute heartbeat filtering","now":"2026-12-10T14:10:52Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/heartbeat/entity_modify.go:15","func":"1","level":"debug","m
+essage":"execute heartbeat entity modifier","now":"2026-12-10T14:10:52Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/remote/remote.go:47","func":"1","level":"debug","message":"e
+xecute remote file detection","now":"2026-12-10T14:10:52Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/filestats/filestats.go:29","func":"1","level":"debug","messa
+ge":"execute filestats detection","now":"2026-12-10T14:10:52Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/language/language.go:19","func":"1","level":"debug","message
+":"execute language detection","now":"2026-12-10T14:10:52Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/deps/deps.go:38","func":"1","level":"debug","message":"execu
+te dependency detection","now":"2026-12-10T14:10:52Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/project.go:69","func":"1","level":"debug","message":
+"execute project detection","now":"2026-12-10T14:10:52Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/file.go:22","func":"Detect","level":"debug","message
+":"execute file project detection","now":"2026-12-10T14:10:52Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/map.go:29","func":"Detect","level":"debug","message"
+:"execute map project detection","now":"2026-12-10T14:10:52Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/git.go:23","func":"Detect","level":"debug","message"
+:"execute git project detection","now":"2026-12-10T14:10:52Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/filter.go:22","func":"1","level":"debug","message":"
+execute project filtering","now":"2026-12-10T14:10:52Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/heartbeat/sanitize.go:33","func":"1","level":"debug","messag
+e":"execute heartbeat sanitization","now":"2026-12-10T14:10:52Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/offline/offline.go:52","func":"1","level":"debug","message":
+"execute offline queue with file C:\\Users\\User\\.wakatime.bdb","now":"2026-12-10T14:10:52Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/backoff/backoff.go:40","func":"1","level":"debug","message":
+"execute heartbeat backoff algorithm","now":"2026-12-10T14:10:52Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/backoff/backoff.go:78","func":"shouldBackoff","level":"debug
+","message":"exponential backoff tried 10 times since Dec 10 13:44:51, will retry at Dec 10
+18:00:51","now":"2026-12-10T14:10:52Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/offline/offline.go:62","func":"1","level":"debug","message":
+"pushing 1 heartbeat(s) to queue due to error","now":"2026-12-10T14:10:52Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/run.go:246","func":"runCmd","level":"error","message":"faile
+d to run command: sending heartbeat(s) later due to api error: won't send heartbeat due to
+backoff","now":"2026-12-10T14:10:52Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/api/diagnostic.go:28","func":"SendDiagnostics","level":"debu
+g","message":"sending diagnostic data to api at
+https://hackatime.hackclub.com/api/hackatime/v1/plugins/errors","now":"2026-12-10T14:10:52Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/run.go:252","func":"runCmd","level":"warning","message":"fai
+led to send diagnostics: failed to send diagnostics to the API: invalid response status from
+\"https://hackatime.hackclub.com/api/hackatime/v1/plugins/errors\". got: 404, want: 201. body:
+\"{\\\"error\\\":\\\"Page Not Found\\\",\\\"message\\\":\\\"The page you were looking for doesn't exist. You may have
+mistyped the address or the page may have
+moved.\\\",\\\"status\\\":404}\"","now":"2026-12-10T14:10:53Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/run.go:108","func":"Run","level":"debug","message":"command:
+ heartbeat","now":"2026-12-10T14:11:00Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/heartbeat/heartbeat.go:86","func":"SendHeartbeats","level":"
+debug","message":"params: api params: (api key: '<hidden>c35e', api url:
+'https://hackatime.hackclub.com/api/hackatime/v1', backoff at: '2026-12-10T13:44:51Z', backoff retries: 10, hostname:
+'Lenovo', plugin: 'vscode/1.79.2 vscode-wakatime/25.0.7', timeout: 2m0s, disable ssl verify: false, proxy url: '', ssl
+cert filepath: ''), heartbeat params: (category: 'coding', cursor position: '1', entity:
+'c:\\Users\\User\\Desktop\\project\\velo-bci\\test.py', entity type: 'file', num extra heartbeats: 0, is write: false,
+language: '', line number: '1', lines in file: '1', time: 1796911860.55075, filter params: (exclude: '[]', exclude
+unknown project: false, include: '[]', include only with project file: false), project params: (alternate: 'velo-bci',
+disable submodule: '[]', map patterns: '[]', override: ''), sanitize params: (hide branch names: '[]', hide project
+folder: false, hide file names: '[]', hide project names: '[]', project path override:
+'c:\\Users\\User\\Desktop\\project\\velo-bci')), offline params: (disabled: false, queue file: '', num sync max:
+1000), status bar params: (hide categories: false)","now":"2026-12-10T14:11:00Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/heartbeat/format.go:25","func":"1","level":"debug","message"
+:"execute heartbeat filepath formatting","now":"2026-12-10T14:11:00Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/filter/filter.go:28","func":"1","level":"debug","message":"e
+xecute heartbeat filtering","now":"2026-12-10T14:11:00Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/heartbeat/entity_modify.go:15","func":"1","level":"debug","m
+essage":"execute heartbeat entity modifier","now":"2026-12-10T14:11:00Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/remote/remote.go:47","func":"1","level":"debug","message":"e
+xecute remote file detection","now":"2026-12-10T14:11:00Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/filestats/filestats.go:29","func":"1","level":"debug","messa
+ge":"execute filestats detection","now":"2026-12-10T14:11:00Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/language/language.go:19","func":"1","level":"debug","message
+":"execute language detection","now":"2026-12-10T14:11:00Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/deps/deps.go:38","func":"1","level":"debug","message":"execu
+te dependency detection","now":"2026-12-10T14:11:00Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/project.go:69","func":"1","level":"debug","message":
+"execute project detection","now":"2026-12-10T14:11:00Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/file.go:22","func":"Detect","level":"debug","message
+":"execute file project detection","now":"2026-12-10T14:11:00Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/map.go:29","func":"Detect","level":"debug","message"
+:"execute map project detection","now":"2026-12-10T14:11:00Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/git.go:23","func":"Detect","level":"debug","message"
+:"execute git project detection","now":"2026-12-10T14:11:00Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/filter.go:22","func":"1","level":"debug","message":"
+execute project filtering","now":"2026-12-10T14:11:00Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/heartbeat/sanitize.go:33","func":"1","level":"debug","messag
+e":"execute heartbeat sanitization","now":"2026-12-10T14:11:00Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/offline/offline.go:52","func":"1","level":"debug","message":
+"execute offline queue with file C:\\Users\\User\\.wakatime.bdb","now":"2026-12-10T14:11:00Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/backoff/backoff.go:40","func":"1","level":"debug","message":
+"execute heartbeat backoff algorithm","now":"2026-12-10T14:11:00Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/backoff/backoff.go:78","func":"shouldBackoff","level":"debug
+","message":"exponential backoff tried 10 times since Dec 10 13:44:51, will retry at Dec 10
+18:00:51","now":"2026-12-10T14:11:00Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/offline/offline.go:62","func":"1","level":"debug","message":
+"pushing 1 heartbeat(s) to queue due to error","now":"2026-12-10T14:11:00Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/run.go:246","func":"runCmd","level":"error","message":"faile
+d to run command: sending heartbeat(s) later due to api error: won't send heartbeat due to
+backoff","now":"2026-12-10T14:11:00Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/api/diagnostic.go:28","func":"SendDiagnostics","level":"debu
+g","message":"sending diagnostic data to api at
+https://hackatime.hackclub.com/api/hackatime/v1/plugins/errors","now":"2026-12-10T14:11:00Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/run.go:252","func":"runCmd","level":"warning","message":"fai
+led to send diagnostics: failed to send diagnostics to the API: invalid response status from
+\"https://hackatime.hackclub.com/api/hackatime/v1/plugins/errors\". got: 404, want: 201. body:
+\"{\\\"error\\\":\\\"Page Not Found\\\",\\\"message\\\":\\\"The page you were looking for doesn't exist. You may have
+mistyped the address or the page may have
+moved.\\\",\\\"status\\\":404}\"","now":"2026-12-10T14:11:01Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/run.go:108","func":"Run","level":"debug","message":"command:
+ heartbeat","now":"2026-12-10T14:11:04Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/heartbeat/heartbeat.go:86","func":"SendHeartbeats","level":"
+debug","message":"params: api params: (api key: '<hidden>c35e', api url:
+'https://hackatime.hackclub.com/api/hackatime/v1', backoff at: '2026-12-10T13:44:51Z', backoff retries: 10, hostname:
+'Lenovo', plugin: 'vscode/1.79.2 vscode-wakatime/25.0.7', timeout: 2m0s, disable ssl verify: false, proxy url: '', ssl
+cert filepath: ''), heartbeat params: (category: 'coding', cursor position: '1', entity:
+'c:\\Users\\User\\Desktop\\project\\velo-bci\\BOM.csv', entity type: 'file', num extra heartbeats: 0, is write: false,
+language: '', line number: '1', lines in file: '2', time: 1796911864.64709, filter params: (exclude: '[]', exclude
+unknown project: false, include: '[]', include only with project file: false), project params: (alternate: 'velo-bci',
+disable submodule: '[]', map patterns: '[]', override: ''), sanitize params: (hide branch names: '[]', hide project
+folder: false, hide file names: '[]', hide project names: '[]', project path override:
+'c:\\Users\\User\\Desktop\\project\\velo-bci')), offline params: (disabled: false, queue file: '', num sync max:
+1000), status bar params: (hide categories: false)","now":"2026-12-10T14:11:04Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/heartbeat/format.go:25","func":"1","level":"debug","message"
+:"execute heartbeat filepath formatting","now":"2026-12-10T14:11:04Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/filter/filter.go:28","func":"1","level":"debug","message":"e
+xecute heartbeat filtering","now":"2026-12-10T14:11:04Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/heartbeat/entity_modify.go:15","func":"1","level":"debug","m
+essage":"execute heartbeat entity modifier","now":"2026-12-10T14:11:04Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/remote/remote.go:47","func":"1","level":"debug","message":"e
+xecute remote file detection","now":"2026-12-10T14:11:04Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/filestats/filestats.go:29","func":"1","level":"debug","messa
+ge":"execute filestats detection","now":"2026-12-10T14:11:04Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/language/language.go:19","func":"1","level":"debug","message
+":"execute language detection","now":"2026-12-10T14:11:04Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/language/language.go:40","func":"1","level":"debug","message
+":"failed to detect language on file entity \"C:/Users/User/Desktop/project/velo-bci/BOM.csv\": could not detect the
+language of file \"C:/Users/User/Desktop/project/velo-bci/BOM.csv\"","now":"2026-12-10T14:11:04Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/deps/deps.go:38","func":"1","level":"debug","message":"execu
+te dependency detection","now":"2026-12-10T14:11:04Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/project.go:69","func":"1","level":"debug","message":
+"execute project detection","now":"2026-12-10T14:11:04Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/file.go:22","func":"Detect","level":"debug","message
+":"execute file project detection","now":"2026-12-10T14:11:04Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/map.go:29","func":"Detect","level":"debug","message"
+:"execute map project detection","now":"2026-12-10T14:11:04Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/git.go:23","func":"Detect","level":"debug","message"
+:"execute git project detection","now":"2026-12-10T14:11:04Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/filter.go:22","func":"1","level":"debug","message":"
+execute project filtering","now":"2026-12-10T14:11:04Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/heartbeat/sanitize.go:33","func":"1","level":"debug","messag
+e":"execute heartbeat sanitization","now":"2026-12-10T14:11:04Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/offline/offline.go:52","func":"1","level":"debug","message":
+"execute offline queue with file C:\\Users\\User\\.wakatime.bdb","now":"2026-12-10T14:11:04Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/backoff/backoff.go:40","func":"1","level":"debug","message":
+"execute heartbeat backoff algorithm","now":"2026-12-10T14:11:04Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/backoff/backoff.go:78","func":"shouldBackoff","level":"debug
+","message":"exponential backoff tried 10 times since Dec 10 13:44:51, will retry at Dec 10
+18:00:51","now":"2026-12-10T14:11:04Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/offline/offline.go:62","func":"1","level":"debug","message":
+"pushing 1 heartbeat(s) to queue due to error","now":"2026-12-10T14:11:04Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/run.go:246","func":"runCmd","level":"error","message":"faile
+d to run command: sending heartbeat(s) later due to api error: won't send heartbeat due to
+backoff","now":"2026-12-10T14:11:04Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/api/diagnostic.go:28","func":"SendDiagnostics","level":"debu
+g","message":"sending diagnostic data to api at
+https://hackatime.hackclub.com/api/hackatime/v1/plugins/errors","now":"2026-12-10T14:11:04Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/run.go:252","func":"runCmd","level":"warning","message":"fai
+led to send diagnostics: failed to send diagnostics to the API: invalid response status from
+\"https://hackatime.hackclub.com/api/hackatime/v1/plugins/errors\". got: 404, want: 201. body:
+\"{\\\"error\\\":\\\"Page Not Found\\\",\\\"message\\\":\\\"The page you were looking for doesn't exist. You may have
+mistyped the address or the page may have
+moved.\\\",\\\"status\\\":404}\"","now":"2026-12-10T14:11:05Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/run.go:108","func":"Run","level":"debug","message":"command:
+ heartbeat","now":"2026-12-10T14:11:16Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/heartbeat/heartbeat.go:86","func":"SendHeartbeats","level":"
+debug","message":"params: api params: (api key: '<hidden>c35e', api url:
+'https://hackatime.hackclub.com/api/hackatime/v1', backoff at: '2026-12-10T13:44:51Z', backoff retries: 10, hostname:
+'Lenovo', plugin: 'vscode/1.79.2 vscode-wakatime/25.0.7', timeout: 2m0s, disable ssl verify: false, proxy url: '', ssl
+cert filepath: ''), heartbeat params: (category: 'coding', cursor position: '6', entity:
+'c:\\Users\\User\\Desktop\\project\\velo-bci\\BOM.csv', entity type: 'file', num extra heartbeats: 0, is write: true,
+language: '', line number: '2', lines in file: '2', time: 1796911876.77795, filter params: (exclude: '[]', exclude
+unknown project: false, include: '[]', include only with project file: false), project params: (alternate: 'velo-bci',
+disable submodule: '[]', map patterns: '[]', override: ''), sanitize params: (hide branch names: '[]', hide project
+folder: false, hide file names: '[]', hide project names: '[]', project path override:
+'c:\\Users\\User\\Desktop\\project\\velo-bci')), offline params: (disabled: false, queue file: '', num sync max:
+1000), status bar params: (hide categories: false)","now":"2026-12-10T14:11:16Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/heartbeat/format.go:25","func":"1","level":"debug","message"
+:"execute heartbeat filepath formatting","now":"2026-12-10T14:11:16Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/filter/filter.go:28","func":"1","level":"debug","message":"e
+xecute heartbeat filtering","now":"2026-12-10T14:11:16Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/heartbeat/entity_modify.go:15","func":"1","level":"debug","m
+essage":"execute heartbeat entity modifier","now":"2026-12-10T14:11:16Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/remote/remote.go:47","func":"1","level":"debug","message":"e
+xecute remote file detection","now":"2026-12-10T14:11:16Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/filestats/filestats.go:29","func":"1","level":"debug","messa
+ge":"execute filestats detection","now":"2026-12-10T14:11:16Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/language/language.go:19","func":"1","level":"debug","message
+":"execute language detection","now":"2026-12-10T14:11:16Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/language/language.go:40","func":"1","level":"debug","message
+":"failed to detect language on file entity \"C:/Users/User/Desktop/project/velo-bci/BOM.csv\": could not detect the
+language of file \"C:/Users/User/Desktop/project/velo-bci/BOM.csv\"","now":"2026-12-10T14:11:16Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/deps/deps.go:38","func":"1","level":"debug","message":"execu
+te dependency detection","now":"2026-12-10T14:11:16Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/project.go:69","func":"1","level":"debug","message":
+"execute project detection","now":"2026-12-10T14:11:16Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/file.go:22","func":"Detect","level":"debug","message
+":"execute file project detection","now":"2026-12-10T14:11:16Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/map.go:29","func":"Detect","level":"debug","message"
+:"execute map project detection","now":"2026-12-10T14:11:16Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/git.go:23","func":"Detect","level":"debug","message"
+:"execute git project detection","now":"2026-12-10T14:11:16Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/filter.go:22","func":"1","level":"debug","message":"
+execute project filtering","now":"2026-12-10T14:11:16Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/heartbeat/sanitize.go:33","func":"1","level":"debug","messag
+e":"execute heartbeat sanitization","now":"2026-12-10T14:11:16Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/offline/offline.go:52","func":"1","level":"debug","message":
+"execute offline queue with file C:\\Users\\User\\.wakatime.bdb","now":"2026-12-10T14:11:16Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/backoff/backoff.go:40","func":"1","level":"debug","message":
+"execute heartbeat backoff algorithm","now":"2026-12-10T14:11:16Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/backoff/backoff.go:78","func":"shouldBackoff","level":"debug
+","message":"exponential backoff tried 10 times since Dec 10 13:44:51, will retry at Dec 10
+18:00:51","now":"2026-12-10T14:11:16Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/offline/offline.go:62","func":"1","level":"debug","message":
+"pushing 1 heartbeat(s) to queue due to error","now":"2026-12-10T14:11:16Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/run.go:246","func":"runCmd","level":"error","message":"faile
+d to run command: sending heartbeat(s) later due to api error: won't send heartbeat due to
+backoff","now":"2026-12-10T14:11:17Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/api/diagnostic.go:28","func":"SendDiagnostics","level":"debu
+g","message":"sending diagnostic data to api at
+https://hackatime.hackclub.com/api/hackatime/v1/plugins/errors","now":"2026-12-10T14:11:17Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/run.go:252","func":"runCmd","level":"warning","message":"fai
+led to send diagnostics: failed to send diagnostics to the API: invalid response status from
+\"https://hackatime.hackclub.com/api/hackatime/v1/plugins/errors\". got: 404, want: 201. body:
+\"{\\\"error\\\":\\\"Page Not Found\\\",\\\"message\\\":\\\"The page you were looking for doesn't exist. You may have
+mistyped the address or the page may have
+moved.\\\",\\\"status\\\":404}\"","now":"2026-12-10T14:11:17Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/run.go:108","func":"Run","level":"debug","message":"command:
+ heartbeat","now":"2026-12-10T14:12:36Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/heartbeat/heartbeat.go:86","func":"SendHeartbeats","level":"
+debug","message":"params: api params: (api key: '<hidden>c35e', api url:
+'https://hackatime.hackclub.com/api/hackatime/v1', backoff at: '2026-12-10T13:44:51Z', backoff retries: 10, hostname:
+'Lenovo', plugin: 'vscode/1.79.2 vscode-wakatime/25.0.7', timeout: 2m0s, disable ssl verify: false, proxy url: '', ssl
+cert filepath: ''), heartbeat params: (category: 'coding', cursor position: '1', entity:
+'c:\\Users\\User\\Desktop\\project\\velo-bci\\.wakatime-project', entity type: 'file', num extra heartbeats: 0, is
+write: false, language: '', line number: '1', lines in file: '1', time: 1796911956.12732, filter params: (exclude:
+'[]', exclude unknown project: false, include: '[]', include only with project file: false), project params:
+(alternate: 'velo-bci', disable submodule: '[]', map patterns: '[]', override: ''), sanitize params: (hide branch
+names: '[]', hide project folder: false, hide file names: '[]', hide project names: '[]', project path override:
+'c:\\Users\\User\\Desktop\\project\\velo-bci')), offline params: (disabled: false, queue file: '', num sync max:
+1000), status bar params: (hide categories: false)","now":"2026-12-10T14:12:36Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/heartbeat/format.go:25","func":"1","level":"debug","message"
+:"execute heartbeat filepath formatting","now":"2026-12-10T14:12:36Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/filter/filter.go:28","func":"1","level":"debug","message":"e
+xecute heartbeat filtering","now":"2026-12-10T14:12:36Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/heartbeat/entity_modify.go:15","func":"1","level":"debug","m
+essage":"execute heartbeat entity modifier","now":"2026-12-10T14:12:36Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/remote/remote.go:47","func":"1","level":"debug","message":"e
+xecute remote file detection","now":"2026-12-10T14:12:36Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/filestats/filestats.go:29","func":"1","level":"debug","messa
+ge":"execute filestats detection","now":"2026-12-10T14:12:36Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/language/language.go:19","func":"1","level":"debug","message
+":"execute language detection","now":"2026-12-10T14:12:36Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/language/language.go:40","func":"1","level":"debug","message
+":"failed to detect language on file entity \"C:/Users/User/Desktop/project/velo-bci/.wakatime-project\": could not
+detect the language of file
+\"C:/Users/User/Desktop/project/velo-bci/.wakatime-project\"","now":"2026-12-10T14:12:36Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/deps/deps.go:38","func":"1","level":"debug","message":"execu
+te dependency detection","now":"2026-12-10T14:12:36Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/project.go:69","func":"1","level":"debug","message":
+"execute project detection","now":"2026-12-10T14:12:36Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/file.go:22","func":"Detect","level":"debug","message
+":"execute file project detection","now":"2026-12-10T14:12:36Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/file.go:29","func":"Detect","level":"debug","message
+":"wakatime project file found at:
+C:\\Users\\User\\Desktop\\project\\velo-bci\\.wakatime-project","now":"2026-12-10T14:12:36Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/git.go:23","func":"Detect","level":"debug","message"
+:"execute git project detection","now":"2026-12-10T14:12:36Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/filter.go:22","func":"1","level":"debug","message":"
+execute project filtering","now":"2026-12-10T14:12:36Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/heartbeat/sanitize.go:33","func":"1","level":"debug","messag
+e":"execute heartbeat sanitization","now":"2026-12-10T14:12:36Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/offline/offline.go:52","func":"1","level":"debug","message":
+"execute offline queue with file C:\\Users\\User\\.wakatime.bdb","now":"2026-12-10T14:12:36Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/backoff/backoff.go:40","func":"1","level":"debug","message":
+"execute heartbeat backoff algorithm","now":"2026-12-10T14:12:36Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/backoff/backoff.go:78","func":"shouldBackoff","level":"debug
+","message":"exponential backoff tried 10 times since Dec 10 13:44:51, will retry at Dec 10
+18:00:51","now":"2026-12-10T14:12:36Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/offline/offline.go:62","func":"1","level":"debug","message":
+"pushing 1 heartbeat(s) to queue due to error","now":"2026-12-10T14:12:36Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/run.go:246","func":"runCmd","level":"error","message":"faile
+d to run command: sending heartbeat(s) later due to api error: won't send heartbeat due to
+backoff","now":"2026-12-10T14:12:36Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/api/diagnostic.go:28","func":"SendDiagnostics","level":"debu
+g","message":"sending diagnostic data to api at
+https://hackatime.hackclub.com/api/hackatime/v1/plugins/errors","now":"2026-12-10T14:12:36Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/run.go:252","func":"runCmd","level":"warning","message":"fai
+led to send diagnostics: failed to send diagnostics to the API: invalid response status from
+\"https://hackatime.hackclub.com/api/hackatime/v1/plugins/errors\". got: 404, want: 201. body:
+\"{\\\"error\\\":\\\"Page Not Found\\\",\\\"message\\\":\\\"The page you were looking for doesn't exist. You may have
+mistyped the address or the page may have
+moved.\\\",\\\"status\\\":404}\"","now":"2026-12-10T14:12:37Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/run.go:108","func":"Run","level":"debug","message":"command:
+ heartbeat","now":"2026-12-10T14:12:40Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/heartbeat/heartbeat.go:86","func":"SendHeartbeats","level":"
+debug","message":"params: api params: (api key: '<hidden>c35e', api url:
+'https://hackatime.hackclub.com/api/hackatime/v1', backoff at: '2026-12-10T13:44:51Z', backoff retries: 10, hostname:
+'Lenovo', plugin: 'vscode/1.79.2 vscode-wakatime/25.0.7', timeout: 2m0s, disable ssl verify: false, proxy url: '', ssl
+cert filepath: ''), heartbeat params: (category: 'coding', cursor position: '6', entity:
+'c:\\Users\\User\\Desktop\\project\\velo-bci\\BOM.csv', entity type: 'file', num extra heartbeats: 0, is write: false,
+language: '', line number: '2', lines in file: '2', time: 1796911960.81679, filter params: (exclude: '[]', exclude
+unknown project: false, include: '[]', include only with project file: false), project params: (alternate: 'velo-bci',
+disable submodule: '[]', map patterns: '[]', override: ''), sanitize params: (hide branch names: '[]', hide project
+folder: false, hide file names: '[]', hide project names: '[]', project path override:
+'c:\\Users\\User\\Desktop\\project\\velo-bci')), offline params: (disabled: false, queue file: '', num sync max:
+1000), status bar params: (hide categories: false)","now":"2026-12-10T14:12:40Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/heartbeat/format.go:25","func":"1","level":"debug","message"
+:"execute heartbeat filepath formatting","now":"2026-12-10T14:12:40Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/filter/filter.go:28","func":"1","level":"debug","message":"e
+xecute heartbeat filtering","now":"2026-12-10T14:12:40Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/heartbeat/entity_modify.go:15","func":"1","level":"debug","m
+essage":"execute heartbeat entity modifier","now":"2026-12-10T14:12:40Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/remote/remote.go:47","func":"1","level":"debug","message":"e
+xecute remote file detection","now":"2026-12-10T14:12:40Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/filestats/filestats.go:29","func":"1","level":"debug","messa
+ge":"execute filestats detection","now":"2026-12-10T14:12:40Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/language/language.go:19","func":"1","level":"debug","message
+":"execute language detection","now":"2026-12-10T14:12:40Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/language/language.go:40","func":"1","level":"debug","message
+":"failed to detect language on file entity \"C:/Users/User/Desktop/project/velo-bci/BOM.csv\": could not detect the
+language of file \"C:/Users/User/Desktop/project/velo-bci/BOM.csv\"","now":"2026-12-10T14:12:40Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/deps/deps.go:38","func":"1","level":"debug","message":"execu
+te dependency detection","now":"2026-12-10T14:12:40Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/project.go:69","func":"1","level":"debug","message":
+"execute project detection","now":"2026-12-10T14:12:40Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/file.go:22","func":"Detect","level":"debug","message
+":"execute file project detection","now":"2026-12-10T14:12:40Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/file.go:29","func":"Detect","level":"debug","message
+":"wakatime project file found at:
+C:\\Users\\User\\Desktop\\project\\velo-bci\\.wakatime-project","now":"2026-12-10T14:12:40Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/git.go:23","func":"Detect","level":"debug","message"
+:"execute git project detection","now":"2026-12-10T14:12:40Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/filter.go:22","func":"1","level":"debug","message":"
+execute project filtering","now":"2026-12-10T14:12:40Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/heartbeat/sanitize.go:33","func":"1","level":"debug","messag
+e":"execute heartbeat sanitization","now":"2026-12-10T14:12:40Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/offline/offline.go:52","func":"1","level":"debug","message":
+"execute offline queue with file C:\\Users\\User\\.wakatime.bdb","now":"2026-12-10T14:12:40Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/backoff/backoff.go:40","func":"1","level":"debug","message":
+"execute heartbeat backoff algorithm","now":"2026-12-10T14:12:40Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/backoff/backoff.go:78","func":"shouldBackoff","level":"debug
+","message":"exponential backoff tried 10 times since Dec 10 13:44:51, will retry at Dec 10
+18:00:51","now":"2026-12-10T14:12:40Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/offline/offline.go:62","func":"1","level":"debug","message":
+"pushing 1 heartbeat(s) to queue due to error","now":"2026-12-10T14:12:40Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/run.go:246","func":"runCmd","level":"error","message":"faile
+d to run command: sending heartbeat(s) later due to api error: won't send heartbeat due to
+backoff","now":"2026-12-10T14:12:40Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/api/diagnostic.go:28","func":"SendDiagnostics","level":"debu
+g","message":"sending diagnostic data to api at
+https://hackatime.hackclub.com/api/hackatime/v1/plugins/errors","now":"2026-12-10T14:12:40Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/run.go:252","func":"runCmd","level":"warning","message":"fai
+led to send diagnostics: failed to send diagnostics to the API: invalid response status from
+\"https://hackatime.hackclub.com/api/hackatime/v1/plugins/errors\". got: 404, want: 201. body:
+\"{\\\"error\\\":\\\"Page Not Found\\\",\\\"message\\\":\\\"The page you were looking for doesn't exist. You may have
+mistyped the address or the page may have
+moved.\\\",\\\"status\\\":404}\"","now":"2026-12-10T14:12:41Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/run.go:108","func":"Run","level":"debug","message":"command:
+ heartbeat","now":"2026-12-10T14:12:43Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/heartbeat/heartbeat.go:86","func":"SendHeartbeats","level":"
+debug","message":"params: api params: (api key: '<hidden>c35e', api url:
+'https://hackatime.hackclub.com/api/hackatime/v1', backoff at: '2026-12-10T13:44:51Z', backoff retries: 10, hostname:
+'Lenovo', plugin: 'vscode/1.79.2 vscode-wakatime/25.0.7', timeout: 2m0s, disable ssl verify: false, proxy url: '', ssl
+cert filepath: ''), heartbeat params: (category: 'coding', cursor position: '6', entity:
+'c:\\Users\\User\\Desktop\\project\\velo-bci\\BOM.csv', entity type: 'file', num extra heartbeats: 0, is write: false,
+language: '', line number: '2', lines in file: '2', time: 1796911963.69854, filter params: (exclude: '[]', exclude
+unknown project: false, include: '[]', include only with project file: false), project params: (alternate: 'velo-bci',
+disable submodule: '[]', map patterns: '[]', override: ''), sanitize params: (hide branch names: '[]', hide project
+folder: false, hide file names: '[]', hide project names: '[]', project path override:
+'c:\\Users\\User\\Desktop\\project\\velo-bci')), offline params: (disabled: false, queue file: '', num sync max:
+1000), status bar params: (hide categories: false)","now":"2026-12-10T14:12:43Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/heartbeat/format.go:25","func":"1","level":"debug","message"
+:"execute heartbeat filepath formatting","now":"2026-12-10T14:12:43Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/filter/filter.go:28","func":"1","level":"debug","message":"e
+xecute heartbeat filtering","now":"2026-12-10T14:12:43Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/heartbeat/entity_modify.go:15","func":"1","level":"debug","m
+essage":"execute heartbeat entity modifier","now":"2026-12-10T14:12:43Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/remote/remote.go:47","func":"1","level":"debug","message":"e
+xecute remote file detection","now":"2026-12-10T14:12:43Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/filestats/filestats.go:29","func":"1","level":"debug","messa
+ge":"execute filestats detection","now":"2026-12-10T14:12:43Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/language/language.go:19","func":"1","level":"debug","message
+":"execute language detection","now":"2026-12-10T14:12:43Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/language/language.go:40","func":"1","level":"debug","message
+":"failed to detect language on file entity \"C:/Users/User/Desktop/project/velo-bci/BOM.csv\": could not detect the
+language of file \"C:/Users/User/Desktop/project/velo-bci/BOM.csv\"","now":"2026-12-10T14:12:43Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/deps/deps.go:38","func":"1","level":"debug","message":"execu
+te dependency detection","now":"2026-12-10T14:12:43Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/project.go:69","func":"1","level":"debug","message":
+"execute project detection","now":"2026-12-10T14:12:43Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/file.go:22","func":"Detect","level":"debug","message
+":"execute file project detection","now":"2026-12-10T14:12:43Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/file.go:29","func":"Detect","level":"debug","message
+":"wakatime project file found at:
+C:\\Users\\User\\Desktop\\project\\velo-bci\\.wakatime-project","now":"2026-12-10T14:12:43Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/git.go:23","func":"Detect","level":"debug","message"
+:"execute git project detection","now":"2026-12-10T14:12:43Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/filter.go:22","func":"1","level":"debug","message":"
+execute project filtering","now":"2026-12-10T14:12:43Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/heartbeat/sanitize.go:33","func":"1","level":"debug","messag
+e":"execute heartbeat sanitization","now":"2026-12-10T14:12:43Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/offline/offline.go:52","func":"1","level":"debug","message":
+"execute offline queue with file C:\\Users\\User\\.wakatime.bdb","now":"2026-12-10T14:12:43Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/backoff/backoff.go:40","func":"1","level":"debug","message":
+"execute heartbeat backoff algorithm","now":"2026-12-10T14:12:43Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/backoff/backoff.go:78","func":"shouldBackoff","level":"debug
+","message":"exponential backoff tried 10 times since Dec 10 13:44:51, will retry at Dec 10
+18:00:51","now":"2026-12-10T14:12:43Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/offline/offline.go:62","func":"1","level":"debug","message":
+"pushing 1 heartbeat(s) to queue due to error","now":"2026-12-10T14:12:43Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/run.go:246","func":"runCmd","level":"error","message":"faile
+d to run command: sending heartbeat(s) later due to api error: won't send heartbeat due to
+backoff","now":"2026-12-10T14:12:43Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/api/diagnostic.go:28","func":"SendDiagnostics","level":"debu
+g","message":"sending diagnostic data to api at
+https://hackatime.hackclub.com/api/hackatime/v1/plugins/errors","now":"2026-12-10T14:12:43Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/run.go:252","func":"runCmd","level":"warning","message":"fai
+led to send diagnostics: failed to send diagnostics to the API: invalid response status from
+\"https://hackatime.hackclub.com/api/hackatime/v1/plugins/errors\". got: 404, want: 201. body:
+\"{\\\"error\\\":\\\"Page Not Found\\\",\\\"message\\\":\\\"The page you were looking for doesn't exist. You may have
+mistyped the address or the page may have
+moved.\\\",\\\"status\\\":404}\"","now":"2026-12-10T14:12:44Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/run.go:108","func":"Run","level":"debug","message":"command:
+ heartbeat","now":"2026-12-10T14:13:57Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/heartbeat/heartbeat.go:86","func":"SendHeartbeats","level":"
+debug","message":"params: api params: (api key: '<hidden>c35e', api url:
+'https://hackatime.hackclub.com/api/hackatime/v1', backoff at: '2026-12-10T13:44:51Z', backoff retries: 10, hostname:
+'Lenovo', plugin: 'vscode/1.79.2 vscode-wakatime/25.0.7', timeout: 2m0s, disable ssl verify: false, proxy url: '', ssl
+cert filepath: ''), heartbeat params: (category: 'coding', cursor position: '1', entity:
+'c:\\Users\\User\\Desktop\\project\\velo-bci\\velo-v1\\modules\\cv\\object_detection.py', entity type: 'file', num
+extra heartbeats: 0, is write: false, language: '', line number: '1', lines in file: '1', time: 1796912037.85298,
+filter params: (exclude: '[]', exclude unknown project: false, include: '[]', include only with project file: false),
+project params: (alternate: 'velo-bci', disable submodule: '[]', map patterns: '[]', override: ''), sanitize params:
+(hide branch names: '[]', hide project folder: false, hide file names: '[]', hide project names: '[]', project path
+override: 'c:\\Users\\User\\Desktop\\project\\velo-bci')), offline params: (disabled: false, queue file: '', num sync
+max: 1000), status bar params: (hide categories: false)","now":"2026-12-10T14:13:57Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/heartbeat/format.go:25","func":"1","level":"debug","message"
+:"execute heartbeat filepath formatting","now":"2026-12-10T14:13:58Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/filter/filter.go:28","func":"1","level":"debug","message":"e
+xecute heartbeat filtering","now":"2026-12-10T14:13:58Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/heartbeat/entity_modify.go:15","func":"1","level":"debug","m
+essage":"execute heartbeat entity modifier","now":"2026-12-10T14:13:58Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/remote/remote.go:47","func":"1","level":"debug","message":"e
+xecute remote file detection","now":"2026-12-10T14:13:58Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/filestats/filestats.go:29","func":"1","level":"debug","messa
+ge":"execute filestats detection","now":"2026-12-10T14:13:58Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/language/language.go:19","func":"1","level":"debug","message
+":"execute language detection","now":"2026-12-10T14:13:58Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/deps/deps.go:38","func":"1","level":"debug","message":"execu
+te dependency detection","now":"2026-12-10T14:13:58Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/project.go:69","func":"1","level":"debug","message":
+"execute project detection","now":"2026-12-10T14:13:58Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/file.go:22","func":"Detect","level":"debug","message
+":"execute file project detection","now":"2026-12-10T14:13:58Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/file.go:29","func":"Detect","level":"debug","message
+":"wakatime project file found at:
+C:\\Users\\User\\Desktop\\project\\velo-bci\\.wakatime-project","now":"2026-12-10T14:13:58Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/git.go:23","func":"Detect","level":"debug","message"
+:"execute git project detection","now":"2026-12-10T14:13:58Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/filter.go:22","func":"1","level":"debug","message":"
+execute project filtering","now":"2026-12-10T14:13:58Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/heartbeat/sanitize.go:33","func":"1","level":"debug","messag
+e":"execute heartbeat sanitization","now":"2026-12-10T14:13:58Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/offline/offline.go:52","func":"1","level":"debug","message":
+"execute offline queue with file C:\\Users\\User\\.wakatime.bdb","now":"2026-12-10T14:13:58Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/backoff/backoff.go:40","func":"1","level":"debug","message":
+"execute heartbeat backoff algorithm","now":"2026-12-10T14:13:58Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/backoff/backoff.go:78","func":"shouldBackoff","level":"debug
+","message":"exponential backoff tried 10 times since Dec 10 13:44:51, will retry at Dec 10
+18:00:51","now":"2026-12-10T14:13:58Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/offline/offline.go:62","func":"1","level":"debug","message":
+"pushing 1 heartbeat(s) to queue due to error","now":"2026-12-10T14:13:58Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/run.go:246","func":"runCmd","level":"error","message":"faile
+d to run command: sending heartbeat(s) later due to api error: won't send heartbeat due to
+backoff","now":"2026-12-10T14:13:58Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/api/diagnostic.go:28","func":"SendDiagnostics","level":"debu
+g","message":"sending diagnostic data to api at
+https://hackatime.hackclub.com/api/hackatime/v1/plugins/errors","now":"2026-12-10T14:13:58Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/run.go:252","func":"runCmd","level":"warning","message":"fai
+led to send diagnostics: failed to send diagnostics to the API: invalid response status from
+\"https://hackatime.hackclub.com/api/hackatime/v1/plugins/errors\". got: 404, want: 201. body:
+\"{\\\"error\\\":\\\"Page Not Found\\\",\\\"message\\\":\\\"The page you were looking for doesn't exist. You may have
+mistyped the address or the page may have
+moved.\\\",\\\"status\\\":404}\"","now":"2026-12-10T14:13:59Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/run.go:108","func":"Run","level":"debug","message":"command:
+ heartbeat","now":"2026-12-10T14:14:08Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/heartbeat/heartbeat.go:86","func":"SendHeartbeats","level":"
+debug","message":"params: api params: (api key: '<hidden>c35e', api url:
+'https://hackatime.hackclub.com/api/hackatime/v1', backoff at: '2026-12-10T13:44:51Z', backoff retries: 10, hostname:
+'Lenovo', plugin: 'vscode/1.79.2 vscode-wakatime/25.0.7', timeout: 2m0s, disable ssl verify: false, proxy url: '', ssl
+cert filepath: ''), heartbeat params: (category: 'coding', cursor position: '19', entity:
+'c:\\Users\\User\\Desktop\\project\\velo-bci\\velo-v1\\modules\\cv\\object_detection.py', entity type: 'file', num
+extra heartbeats: 0, is write: true, language: '', line number: '1', lines in file: '1', time: 1796912048.93189,
+filter params: (exclude: '[]', exclude unknown project: false, include: '[]', include only with project file: false),
+project params: (alternate: 'velo-bci', disable submodule: '[]', map patterns: '[]', override: ''), sanitize params:
+(hide branch names: '[]', hide project folder: false, hide file names: '[]', hide project names: '[]', project path
+override: 'c:\\Users\\User\\Desktop\\project\\velo-bci')), offline params: (disabled: false, queue file: '', num sync
+max: 1000), status bar params: (hide categories: false)","now":"2026-12-10T14:14:08Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/heartbeat/format.go:25","func":"1","level":"debug","message"
+:"execute heartbeat filepath formatting","now":"2026-12-10T14:14:09Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/filter/filter.go:28","func":"1","level":"debug","message":"e
+xecute heartbeat filtering","now":"2026-12-10T14:14:09Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/heartbeat/entity_modify.go:15","func":"1","level":"debug","m
+essage":"execute heartbeat entity modifier","now":"2026-12-10T14:14:09Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/remote/remote.go:47","func":"1","level":"debug","message":"e
+xecute remote file detection","now":"2026-12-10T14:14:09Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/filestats/filestats.go:29","func":"1","level":"debug","messa
+ge":"execute filestats detection","now":"2026-12-10T14:14:09Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/language/language.go:19","func":"1","level":"debug","message
+":"execute language detection","now":"2026-12-10T14:14:09Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/deps/deps.go:38","func":"1","level":"debug","message":"execu
+te dependency detection","now":"2026-12-10T14:14:09Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/project.go:69","func":"1","level":"debug","message":
+"execute project detection","now":"2026-12-10T14:14:09Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/file.go:22","func":"Detect","level":"debug","message
+":"execute file project detection","now":"2026-12-10T14:14:09Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/file.go:29","func":"Detect","level":"debug","message
+":"wakatime project file found at:
+C:\\Users\\User\\Desktop\\project\\velo-bci\\.wakatime-project","now":"2026-12-10T14:14:09Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/git.go:23","func":"Detect","level":"debug","message"
+:"execute git project detection","now":"2026-12-10T14:14:09Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/project/filter.go:22","func":"1","level":"debug","message":"
+execute project filtering","now":"2026-12-10T14:14:09Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/heartbeat/sanitize.go:33","func":"1","level":"debug","messag
+e":"execute heartbeat sanitization","now":"2026-12-10T14:14:09Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/offline/offline.go:52","func":"1","level":"debug","message":
+"execute offline queue with file C:\\Users\\User\\.wakatime.bdb","now":"2026-12-10T14:14:09Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/backoff/backoff.go:40","func":"1","level":"debug","message":
+"execute heartbeat backoff algorithm","now":"2026-12-10T14:14:09Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/backoff/backoff.go:78","func":"shouldBackoff","level":"debug
+","message":"exponential backoff tried 10 times since Dec 10 13:44:51, will retry at Dec 10
+18:00:51","now":"2026-12-10T14:14:09Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/offline/offline.go:62","func":"1","level":"debug","message":
+"pushing 1 heartbeat(s) to queue due to error","now":"2026-12-10T14:14:09Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/run.go:246","func":"runCmd","level":"error","message":"faile
+d to run command: sending heartbeat(s) later due to api error: won't send heartbeat due to
+backoff","now":"2026-12-10T14:14:09Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/pkg/api/diagnostic.go:28","func":"SendDiagnostics","level":"debu
+g","message":"sending diagnostic data to api at
+https://hackatime.hackclub.com/api/hackatime/v1/plugins/errors","now":"2026-12-10T14:14:09Z","version":"v1.38.0"}
+{"caller":"/home/runner/work/wakatime-cli/wakatime-cli/cmd/run.go:252","func":"runCmd","level":"warning","message":"fai
+led to send diagnostics: failed to send diagnostics to the API: invalid response status from
+\"https://hackatime.hackclub.com/api/hackatime/v1/plugins/errors\". got: 404, want: 201. body:
+\"{\\\"error\\\":\\\"Page Not Found\\\",\\\"message\\\":\\\"The page you were looking for doesn't exist. You may have
+mistyped the address or the page may have
+moved.\\\",\\\"status\\\":404}\"","now":"2026-12-10T14:14:10Z","version":"v1.38.0"}
+
+
+PS C:\WINDOWS\system32> $cli = "$env:USERPROFILE\.wakatime\wakatime-cli-windows-amd64.exe"
+PS C:\WINDOWS\system32> & $cli --version
+v1.38.0
+PS C:\WINDOWS\system32> & $cli --help | Select-String "sync-offline-activity|offline-count"
+
+      --offline-count                    Prints the number of heartbeats in the offline db, then exits.
+      --sync-offline-activity string     Amount of offline activity to sync from your local ~/.wakatime.bdb bolt file
+to your WakaTime Dashboard before exiting. Can be "none" or a positive integer. Defaults to 1000, meaning after
+sending a heartbeat while online, all queued offline heartbeats are sent to WakaTime API, up to a limit of 1000. Can
+be used without --entity to only sync offline activity without generating new heartbeats. (default "1000")
+
+
+PS C:\WINDOWS\system32>
+
+
+could the version incompatability be the reason why the upload failed?
