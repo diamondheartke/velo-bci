@@ -25,3 +25,6 @@ __pycache__/
 build/
 dist/
 *.egg-info/
+
+# VS code workspace
+velo-bci-workspace.code-workspace
