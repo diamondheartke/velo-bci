@@ -1,0 +1,178 @@
+    .gitignore
+    .wakatime-project
+    BOM.csv
+    JOURNAL.md
+    README.md
+    Thumbs.db
+    description.txt
+    local-journal-entry.md
+    markdown_review.html
+    tree.txt
+    tree_gen.py
+    velo-banner.jpg
+    velo-bci-workspace.code-workspace
+    velo-bci.geany
+images/
+    images\Thumbs.db
+    images\regions.jpg
+    images\simple_workflow.png
+velo/
+    velo\pyvenv.cfg
+velo\Include/
+velo\Library/
+velo\Library\bin/
+    velo\Library\bin\libimalloc.dll
+    velo\Library\bin\libiomp5md.dll
+    velo\Library\bin\libiomp5md.pdb
+    velo\Library\bin\libiompstubs5md.dll
+    velo\Library\bin\libomp-fallback-cstring.spv
+    velo\Library\bin\mkl_avx.1.dll
+    velo\Library\bin\mkl_avx2.1.dll
+    velo\Library\bin\mkl_avx512.1.dll
+    velo\Library\bin\mkl_blacs_ilp64.1.dll
+    velo\Library\bin\mkl_blacs_intelmpi_ilp64.1.dll
+    velo\Library\bin\mkl_blacs_intelmpi_lp64.1.dll
+    velo\Library\bin\mkl_blacs_lp64.1.dll
+    velo\Library\bin\mkl_blacs_mpich2_ilp64.1.dll
+    velo\Library\bin\mkl_blacs_mpich2_lp64.1.dll
+    velo\Library\bin\mkl_blacs_msmpi_ilp64.1.dll
+    velo\Library\bin\mkl_blacs_msmpi_lp64.1.dll
+    velo\Library\bin\mkl_cdft_core.1.dll
+    velo\Library\bin\mkl_core.1.dll
+    velo\Library\bin\mkl_def.1.dll
+    velo\Library\bin\mkl_intel_thread.1.dll
+    velo\Library\bin\mkl_mc.1.dll
+    velo\Library\bin\mkl_mc3.1.dll
+    velo\Library\bin\mkl_msg.dll
+    velo\Library\bin\mkl_pgi_thread.1.dll
+    velo\Library\bin\mkl_rt.1.dll
+    velo\Library\bin\mkl_scalapack_ilp64.1.dll
+    velo\Library\bin\mkl_scalapack_lp64.1.dll
+    velo\Library\bin\mkl_sequential.1.dll
+    velo\Library\bin\mkl_tbb_thread.1.dll
+    velo\Library\bin\mkl_vml_avx.1.dll
+    velo\Library\bin\mkl_vml_avx2.1.dll
+    velo\Library\bin\mkl_vml_avx512.1.dll
+    velo\Library\bin\mkl_vml_cmpt.1.dll
+    velo\Library\bin\mkl_vml_def.1.dll
+    velo\Library\bin\mkl_vml_mc.1.dll
+    velo\Library\bin\mkl_vml_mc2.1.dll
+    velo\Library\bin\mkl_vml_mc3.1.dll
+    velo\Library\bin\omptarget.dll
+    velo\Library\bin\omptarget.rtl.level0.dll
+    velo\Library\bin\omptarget.rtl.opencl.dll
+    velo\Library\bin\tbb12.dll
+    velo\Library\bin\tbbbind.dll
+    velo\Library\bin\tbbbind_2_0.dll
+    velo\Library\bin\tbbbind_2_5.dll
+    velo\Library\bin\tbbmalloc.dll
+    velo\Library\bin\tbbmalloc_proxy.dll
+velo\Library\lib/
+    velo\Library\lib\libomp-fallback-cstring.obj
+velo\Library\share/
+velo\Library\share\doc/
+velo\Library\share\doc\tbb/
+velo\Library\share\doc\tbb\licensing/
+    velo\Library\share\doc\tbb\licensing\third-party-programs.txt
+velo\share/
+velo\share\doc/
+velo\share\doc\networkx-3.1/
+    velo\share\doc\networkx-3.1\LICENSE.txt
+velo\share\doc\networkx-3.1\examples/
+    velo\share\doc\networkx-3.1\examples\README.txt
+velo\share\doc\networkx-3.1\examples\3d_drawing/
+    velo\share\doc\networkx-3.1\examples\3d_drawing\README.txt
+    velo\share\doc\networkx-3.1\examples\3d_drawing\mayavi2_spring.py
+    velo\share\doc\networkx-3.1\examples\3d_drawing\plot_basic.py
+velo\share\doc\networkx-3.1\examples\algorithms/
+    velo\share\doc\networkx-3.1\examples\algorithms\README.txt
+    velo\share\doc\networkx-3.1\examples\algorithms\WormNet.v3.benchmark.txt
+    velo\share\doc\networkx-3.1\examples\algorithms\hartford_drug.edgelist
+    velo\share\doc\networkx-3.1\examples\algorithms\plot_beam_search.py
+    velo\share\doc\networkx-3.1\examples\algorithms\plot_betweenness_centrality.py
+    velo\share\doc\networkx-3.1\examples\algorithms\plot_blockmodel.py
+    velo\share\doc\networkx-3.1\examples\algorithms\plot_circuits.py
+    velo\share\doc\networkx-3.1\examples\algorithms\plot_davis_club.py
+    velo\share\doc\networkx-3.1\examples\algorithms\plot_dedensification.py
+    velo\share\doc\networkx-3.1\examples\algorithms\plot_girvan_newman.py
+    velo\share\doc\networkx-3.1\examples\algorithms\plot_iterated_dynamical_systems.py
+    velo\share\doc\networkx-3.1\examples\algorithms\plot_krackhardt_centrality.py
+    velo\share\doc\networkx-3.1\examples\algorithms\plot_maximum_independent_set.py
+    velo\share\doc\networkx-3.1\examples\algorithms\plot_parallel_betweenness.py
+    velo\share\doc\networkx-3.1\examples\algorithms\plot_rcm.py
+    velo\share\doc\networkx-3.1\examples\algorithms\plot_snap.py
+    velo\share\doc\networkx-3.1\examples\algorithms\plot_subgraphs.py
+velo\share\doc\networkx-3.1\examples\basic/
+    velo\share\doc\networkx-3.1\examples\basic\README.txt
+    velo\share\doc\networkx-3.1\examples\basic\plot_properties.py
+    velo\share\doc\networkx-3.1\examples\basic\plot_read_write.py
+    velo\share\doc\networkx-3.1\examples\basic\plot_simple_graph.py
+velo\share\doc\networkx-3.1\examples\drawing/
+    velo\share\doc\networkx-3.1\examples\drawing\README.txt
+    velo\share\doc\networkx-3.1\examples\drawing\chess_masters_WCC.pgn.bz2
+    velo\share\doc\networkx-3.1\examples\drawing\knuth_miles.txt.gz
+    velo\share\doc\networkx-3.1\examples\drawing\plot_center_node.py
+    velo\share\doc\networkx-3.1\examples\drawing\plot_chess_masters.py
+    velo\share\doc\networkx-3.1\examples\drawing\plot_custom_node_icons.py
+    velo\share\doc\networkx-3.1\examples\drawing\plot_degree.py
+    velo\share\doc\networkx-3.1\examples\drawing\plot_directed.py
+    velo\share\doc\networkx-3.1\examples\drawing\plot_edge_colormap.py
+    velo\share\doc\networkx-3.1\examples\drawing\plot_ego_graph.py
+    velo\share\doc\networkx-3.1\examples\drawing\plot_eigenvalues.py
+    velo\share\doc\networkx-3.1\examples\drawing\plot_four_grids.py
+    velo\share\doc\networkx-3.1\examples\drawing\plot_house_with_colors.py
+    velo\share\doc\networkx-3.1\examples\drawing\plot_knuth_miles.py
+    velo\share\doc\networkx-3.1\examples\drawing\plot_labels_and_colors.py
+    velo\share\doc\networkx-3.1\examples\drawing\plot_multipartite_graph.py
+    velo\share\doc\networkx-3.1\examples\drawing\plot_node_colormap.py
+    velo\share\doc\networkx-3.1\examples\drawing\plot_rainbow_coloring.py
+    velo\share\doc\networkx-3.1\examples\drawing\plot_random_geometric_graph.py
+    velo\share\doc\networkx-3.1\examples\drawing\plot_sampson.py
+    velo\share\doc\networkx-3.1\examples\drawing\plot_selfloops.py
+    velo\share\doc\networkx-3.1\examples\drawing\plot_simple_path.py
+    velo\share\doc\networkx-3.1\examples\drawing\plot_spectral_grid.py
+    velo\share\doc\networkx-3.1\examples\drawing\plot_tsp.py
+    velo\share\doc\networkx-3.1\examples\drawing\plot_unix_email.py
+    velo\share\doc\networkx-3.1\examples\drawing\plot_weighted_graph.py
+    velo\share\doc\networkx-3.1\examples\drawing\unix_email.mbox
+velo\share\doc\networkx-3.1\examples\graph/
+    velo\share\doc\networkx-3.1\examples\graph\README.txt
+    velo\share\doc\networkx-3.1\examples\graph\plot_dag_layout.py
+    velo\share\doc\networkx-3.1\examples\graph\plot_degree_sequence.py
+    velo\share\doc\networkx-3.1\examples\graph\plot_erdos_renyi.py
+    velo\share\doc\networkx-3.1\examples\graph\plot_expected_degree_sequence.py
+    velo\share\doc\networkx-3.1\examples\graph\plot_football.py
+    velo\share\doc\networkx-3.1\examples\graph\plot_karate_club.py
+    velo\share\doc\networkx-3.1\examples\graph\plot_morse_trie.py
+    velo\share\doc\networkx-3.1\examples\graph\plot_mst.py
+    velo\share\doc\networkx-3.1\examples\graph\plot_napoleon_russian_campaign.py
+    velo\share\doc\networkx-3.1\examples\graph\plot_roget.py
+    velo\share\doc\networkx-3.1\examples\graph\plot_triad_types.py
+    velo\share\doc\networkx-3.1\examples\graph\plot_words.py
+    velo\share\doc\networkx-3.1\examples\graph\roget_dat.txt.gz
+    velo\share\doc\networkx-3.1\examples\graph\words_dat.txt.gz
+velo\share\doc\networkx-3.1\examples\subclass/
+    velo\share\doc\networkx-3.1\examples\subclass\README.txt
+    velo\share\doc\networkx-3.1\examples\subclass\plot_antigraph.py
+    velo\share\doc\networkx-3.1\examples\subclass\plot_printgraph.py
+velo\share\man/
+velo\share\man\man1/
+    velo\share\man\man1\isympy.1
+velo-v1/
+    velo-v1\assembly.step
+velo-v1\BOM/
+    velo-v1\BOM\velo_v1_BOM.csv
+velo-v1\jornal/
+    velo-v1\jornal\Thumbs.db
+    velo-v1\jornal\eeg-budget.jpg
+    velo-v1\jornal\motion-planning.jpg
+    velo-v1\jornal\velo-arm-design-combined.jpg
+    velo-v1\jornal\velo-arm-design.jpg
+    velo-v1\jornal\velo-arm-design2.jpg
+    velo-v1\jornal\velo-arm-design3.jpg
+    velo-v1\jornal\velo-budget.jpg
+    velo-v1\jornal\velo-workflow.jpg
+    velo-v1\jornal\workflow-definition.jpg
+velo-v1\modules/
+velo-v1\modules\cv/
+    velo-v1\modules\cv\object_detection.py
