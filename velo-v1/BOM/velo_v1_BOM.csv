@@ -1,27 +1,16 @@
-Item ID,Subsystem,Component,Preliminary specification,Qty,Material / type,Manufacturing / sourcing,Unit cost (KES),Extended cost (KES),Supplier,Status,Notes
-M-001,Base,Base plate,180 x 160 x 8 mm,1,Aluminium 3 mm or 8 mm plywood/acrylic,Shop cut / donated material,,,TBD,To confirm,Select material based on available fabrication process
-M-002,Base,Base mounting feet,Non-slip rubber feet,4,Rubber,Purchase / donated,,,TBD,To confirm,
-M-003,Structure,Upright tower,112 mm high x 55 x 48 mm envelope,1,Aluminium plate/angle or printed PETG,Shop fabrication / 3D print,,,TBD,To confirm,Structural support; validate stiffness
-M-004,Structure,Upper arm link,180 mm pivot-centre length,1,Aluminium flat/bar or PETG with metal inserts,Shop fabrication / 3D print,,,TBD,To confirm,Final section dimensions depend on load analysis
-M-005,Structure,Forearm link,160 mm pivot-centre length,1,Aluminium flat/bar or PETG with metal inserts,Shop fabrication / 3D print,,,TBD,To confirm,
-M-006,Joints,Shoulder pivot shaft,8 mm diameter shaft with retainers,1,Steel,Purchase / cut,,,TBD,To confirm,Confirm bearing/bushing arrangement
-M-007,Joints,Elbow pivot shaft,8 mm diameter shaft with retainers,1,Steel,Purchase / cut,,,TBD,To confirm,
-M-008,Joints,Flanged bushings or bearings,For 8 mm pivot shafts,4,Metal/polymer,Purchase,,,TBD,To confirm,Two per joint; confirm exact bearing series
-M-009,Actuation,Shoulder actuator,High-torque metal-gear servo or geared DC actuator,1,Actuator,Purchase,,,TBD,Unselected,Torque calculation required before selection
-M-010,Actuation,Elbow actuator,High-torque metal-gear servo or geared DC actuator,1,Actuator,Purchase,,,TBD,Unselected,Torque calculation required before selection
-M-011,Actuation,Gripper actuator,Metal-gear servo with suitable output torque,1,Actuator,Purchase,,,TBD,Unselected,Select after jaw force and linkage design
-M-012,Gripper,Parallel jaw fingers,85 mm long x 14 x 18 mm concept envelope,2,PETG/nylon or aluminium,3D print / machine,,,TBD,To confirm,Replaceable finger tips
-M-013,Gripper,Gripping pads,18 x 18 mm approx. compliant pads,2,TPU/rubber,3D print / purchase,,,TBD,To confirm,Adapt surface to cup and box
-M-014,Gripper,Jaw guide rods,6 mm diameter x 90 mm approx.,2,Steel,Purchase / cut,,,TBD,To confirm,Final guide layout not yet resolved
-M-015,Gripper,Linear bushings,For 6 mm guide rods,4,Polymer/metal,Purchase,,,TBD,To confirm,
-M-016,Gripper,Jaw linkage,Slider/crank or rack linkage set,1 set,Aluminium/PETG/steel,Machine / print,,,TBD,To confirm,Conceptual in current assembly; detailed mechanism pending
-E-001,Electronics,ESP32 development board,ESP32 DevKit compatible,1,Electronics,Purchase / donated,,,TBD,To confirm,Controller for actuator commands and serial communications
-E-002,Electronics,Servo power supply,Regulated supply sized for simultaneous actuator stall current,1,DC supply,Purchase,,,TBD,Unselected,Do not power servos from ESP32 5 V pin
-E-003,Electronics,Motor/servo driver,Multi-channel PWM servo driver if required,1,Driver board,Purchase,,,TBD,To confirm,Depends on actuator interface and count
-E-004,Electronics,Emergency stop,Normally-closed latching switch / power cut-off,1,Electrical safety,Purchase,,,TBD,To confirm,Should interrupt actuator power independently of software
-E-005,Electronics,Wiring and connectors,Stranded wire, connectors, strain relief,1 lot,Electrical,Purchase / donated,,,TBD,To confirm,Wire gauge based on current
-S-001,Sensing,Limit switches,Shoulder and elbow travel limits,4,Electromechanical,Purchase,,,TBD,To confirm,Two per actuated joint where practical
-S-002,Sensing,Camera,USB camera or suitable module,1,Camera,Purchase / existing,,,TBD,To confirm,Exact model depends on CV and mounting
-B-001,Fasteners,M3/M4 fastener assortment,Socket-head screws, nuts, washers,1 lot,Steel,Purchase / donated,,,TBD,To confirm,Finalize lengths from CAD drawings
-B-002,Fasteners,Threaded inserts,Heat-set inserts matched to printed parts,1 lot,Brass,Purchase,,,TBD,To confirm,
-B-003,Fasteners,Cable management,Clips / spiral wrap / ties,1 lot,Polymer,Purchase / donated,,,TBD,To confirm,
+Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes
+ESP32 Type-C USB CH340C WiFi Bluetooth-Compatible Development Board,Part,1,13.57,13.57,https://www.jumia.co.ke/generic-esp32-type-c-usb-ch340c-wifi-bluetooth-compatible-development-board-310921043.html,Jumia - Scan-Edge Technologies,Grant,KSh 1580 + KSh 190 shipping = KSh 1770
+65pcs 1-Pin Male to Male Breadboard Jumper Cable Wire 25cm,Part,1,2.75,2.75,https://www.jumia.co.ke/generic-65pcs-1-pin-male-to-male-breadboard-jumper-cable-wire-264499720.html,Jumia - Clink Technology,Grant,KSh 360 + KSh 150 shipping = KSh 510
+40pcs 20cm Male to Female Jumper Wires - Dupont Cable for Arduino,Part,1,4.59,4.59,https://www.jumia.co.ke/generic-40pcs-20cm-male-to-female-jumper-wires-dupont-cable-for-arduino-58726189.html,Jumia - Gadget Point,Grant,KSh 480 + KSh 119 shipping = KSh 599
+0.96 inch OLED IIC Serial White OLED Display Module 128X64 I2C SSD1306,Part,1,7.29,7.29,https://www.jumia.co.ke/generic-0.96-inch-oled-iic-serial-white-oled-display-module-128x64-i2c-ssd1306-12864-lcd-screen-board-for-arduino-white-328967825.html,Jumia - Scan-Edge Technologies,Grant,KSh 760 + KSh 190 shipping = KSh 950
+LM2596 DC-DC Step Down Buck Converter Adjustable,Part,1,6.44,6.44,https://www.jumia.co.ke/arduino-lm2596-dc-dc-buck-converter-step-down-power-supply-module-adjustable-1.25v30v-for-diy-electronics-327517614.html,Jumia - Teelectronics,Grant,KSh 390 + KSh 150 shipping = KSh 540
+Arduino 600pcs 1% Metal Film Resistor Kit,Part,1,9.89,9.89,https://www.jumia.co.ke/arduino-600pcs-1-metal-film-resistor-kit-327725935.html,Jumia - Teelectronics,Grant,KSh 1100 + KSh 150 shipping = KSh 1250
+LED Assorted Kit 5 Colors (Red Green Blue Yellow White) 3mm/5mm,Part,1,7.81,7.81,https://www.jumia.co.ke/generic-led-assorted-kit-5-colors-red-green-blue-yellow-white-3mm5mm-for-arduino-diy-electronics-projects-327612958.html,Jumia - NX ENGINEERING,Grant,KSh 899 + KSh 119 shipping = KSh 1018
+Veroboard Stripboard Prototype PCB Circuit Board 6.5x14.5cm,Part,2,5.71,11.42,https://www.jumia.co.ke/generic-veroboard-stripboard-prototype-pcb-circuit-board-6.5x14.5cm-for-arduino-diy-audio-projects-pcb-board-330072851.html,Jumia - Seller not confirmed,Grant,KSh 649 each x 2 = KSh 1298 + KSh 150 shipping = KSh 1448
+Oraimo Undo -2 Fast Charging Type-C Data Cable For Phones,Part,1,3.60,3.60,https://www.jumia.co.ke/undo-2-fast-charging-type-c-data-cable-for-phones-oraimo-mpg10622001.html,Jumia - catelectronic,Grant,KSh 449 + KSh 119 shipping = KSh 568
+Arduino TTP223 Touch Button Module,Part,1,3.21,3.21,https://www.jumia.co.ke/arduino-ttp223-touch-button-module.-328530124.html,Jumia - Teelectronics,Grant,KSh 250 + KSh 150 shipping = KSh 400
+Dynavolt 18650 Rechargeable Lithium-Ion Battery 5-Pack,Part,1,6.15,6.15,https://www.jumia.co.ke/dynavolt-lithium-battery-5-pack-3.7v-18650-rechargeable-lithium-ion-battery-high-capacity-long-lasting-cell-328440763.html,Jumia - Dynavolt Lithium Battery,Grant,KSh 800; advertised capacity and discharge rating not specified
+Universal Adjustable Dual-Slot 18650 Battery Charger,Part,1,3.65,3.65,https://www.jumia.co.ke/generic-universal-adjustable-battery-charger-for-18650-all-sizes-dual-slot-fast-charging-led-indicator-325264884.html,Jumia - Digi-Soko Prime,Grant,KSh 475; charging current and independent termination specifications unverified
+Arduino Breadboard 830 Point PCB Board,Part,1,4.52,4.52,https://www.jumia.co.ke/arduino-breadboard-830-point-pcb-board.-327726112.html,Jumia - Teelectronics,Grant,KSh 400 + KSh 150 shipping = KSh 550
+Jumia Shipping and Delivery,Shipping,1,13.73,13.73,,Jumia - Multiple Sellers,Grant,Previous estimated delivery KSh 1787; new-item shipping not yet included
+Total,,,,98.62,,,,
